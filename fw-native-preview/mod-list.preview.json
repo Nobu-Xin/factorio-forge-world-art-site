@@ -1,0 +1,7 @@
+{
+  "mods": [
+    { "name": "base", "enabled": true },
+    { "name": "robotarmy", "enabled": true },
+    { "name": "fw-native-preview", "enabled": true }
+  ]
+}

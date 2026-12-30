@@ -1,0 +1,10 @@
+{
+  "name": "fw-native-stone-furnace-astartes",
+  "version": "0.1.0",
+  "title": "Forge World Stone Furnace - Astartes",
+  "author": "Local self-use preview",
+  "factorio_version": "2.1",
+  "dependencies": [
+    "base >= 2.1.0"
+  ]
+}

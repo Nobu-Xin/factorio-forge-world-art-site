@@ -1,0 +1,8 @@
+{
+  "name": "fw-native-preview-batch-01-blackiron",
+  "version": "0.1.0",
+  "title": "Forge World Native Reskin Batch 01 · Black Iron",
+  "author": "Local self-use preview",
+  "factorio_version": "2.1",
+  "dependencies": ["base >= 2.1.0"]
+}

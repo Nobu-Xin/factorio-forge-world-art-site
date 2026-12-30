@@ -1,0 +1,12 @@
+{
+  "name": "fw-native-preview-fixture",
+  "version": "0.1.0",
+  "title": "Forge World Native Preview Fixture",
+  "author": "Forge World",
+  "factorio_version": "2.1",
+  "dependencies": [
+    "base >= 2.1.28",
+    "fw-native-preview >= 0.2.0"
+  ],
+  "description": "Temporary isolated QA fixture. Places one droid assembling machine for a background screenshot."
+}

@@ -1,0 +1,10 @@
+{
+  "name": "fw-native-stone-furnace-guard",
+  "version": "0.1.0",
+  "title": "Forge World Stone Furnace - Astra Militarum",
+  "author": "Local self-use preview",
+  "factorio_version": "2.1",
+  "dependencies": [
+    "base >= 2.1.0"
+  ]
+}

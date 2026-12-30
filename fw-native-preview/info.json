@@ -1,0 +1,12 @@
+{
+  "name": "fw-native-preview",
+  "version": "0.2.0",
+  "title": "Forge World | Mechanicus Native Art Preview 0.2",
+  "author": "Forge World",
+  "factorio_version": "2.1",
+  "dependencies": [
+    "base >= 2.1.28",
+    "robotarmy = 2.4.28"
+  ],
+  "description": "Isolated Adeptus Mechanicus visual replacement preview for the Robot Army barracks."
+}

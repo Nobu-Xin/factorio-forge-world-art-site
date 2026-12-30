@@ -1,0 +1,16 @@
+{
+  "preview": "fw-native-preview",
+  "version": "0.2.0",
+  "status": "passed_headless_static_interface_scale",
+  "runtime_log": "external-runtime/play-20261229-231759-625/factorio-current.log",
+  "checks": [
+    "通过 graphics/entity/warhammer-barracks.png 312x278 RGBA alpha_bbox=(20, 16, 293, 245)",
+    "通过 graphics/entity/warhammer-barracks-shadow.png 312x278 RGBA alpha_bbox=(29, 185, 297, 261)",
+    "通过 graphics/icons/warhammer-barracks.png 64x64 RGBA alpha_bbox=(0, 0, 64, 64)",
+    "通过图标 64/32/16 px 缩放检查板",
+    "通过 data-final-fixes.lua 主图、阴影、图标绑定",
+    "通过保留原始接口：北向输入、南向输出，碰撞与选择框未改",
+    "通过无窗口 Factorio 基准：external-runtime/play-20261229-231759-625",
+    "通过 2.1.28 加载预览模组并完成 600 tick"
+  ]
+}\n

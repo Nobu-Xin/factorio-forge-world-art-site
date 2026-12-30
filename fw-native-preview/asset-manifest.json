@@ -1,0 +1,21 @@
+{
+  "project": "Forge World",
+  "preview": "fw-native-preview",
+  "version": "0.2.0",
+  "theme": "Adeptus Mechanicus with Factorio-native readability",
+  "status": {
+    "static_assets": "passed",
+    "blind_visual_audit": "passed_with_followups",
+    "blind_technical_audit": "passed",
+    "factorio_runtime_load": "passed_headless_2.1.28",
+    "gameplay_visual_acceptance": "pending_render_capture_paused"
+  },
+  "assets": [
+    {"role":"entity-main","path":"graphics/entity/warhammer-barracks.png","width":312,"height":278,"format":"PNG RGBA","prototype":"droid-assembling-machine"},
+    {"role":"entity-shadow","path":"graphics/entity/warhammer-barracks-shadow.png","width":312,"height":278,"format":"PNG RGBA","prototype":"droid-assembling-machine"},
+    {"role":"item-and-recipe-icon","path":"graphics/icons/warhammer-barracks.png","width":64,"height":64,"format":"PNG RGBA","prototype":"droid-assembling-machine"},
+    {"role":"scale-check","path":"qa/icon-scale-check.png","width":420,"height":170,"format":"PNG RGB","contains":["64 px","32 px","16 px"]}
+  ],
+  "palette": {"black-iron":"#211D1B","martian-red":"#681B1B","rust-red":"#9B3429","old-brass":"#A77A3A","white-metal":"#C6C0B0","data-blue":"#6F8390","furnace-orange":"#E36A2E"},
+  "source_notes": ["Factorio and Robot Army prototype fields remain unchanged except for preview graphics references.","Warhammer visual reference is Adeptus Mechanicus. Exact source files are not included in this preview package.","Version 0.1 assets are archived under ../fw-native-preview-v0.1."]
+}

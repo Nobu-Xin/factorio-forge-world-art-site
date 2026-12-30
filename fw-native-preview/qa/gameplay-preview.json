@@ -1,0 +1,10 @@
+{
+  "status": "render_not_captured_black_frame",
+  "image": "art-prototype/fw-native-preview/qa/gameplay-preview.png",
+  "runtime": "capture-20261229-233556-628",
+  "fixture_mod_logged": true,
+  "log": "factorio-current.log",
+  "note": "后台隐藏窗口 PrintWindow 截图，未发送鼠标键盘输入",
+  "validated_pixels": "all RGB channels are zero",
+  "next_action": "paused per user request"
+}

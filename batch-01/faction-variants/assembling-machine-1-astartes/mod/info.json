@@ -1,0 +1,8 @@
+{
+  "name":"fw-native-assembler-astartes",
+  "version":"0.1.0",
+  "title":"Forge World Assembler - Astartes",
+  "author":"Local self-use preview",
+  "factorio_version":"2.1",
+  "dependencies":["base >= 2.1.0"]
+}

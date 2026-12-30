@@ -1,0 +1,216 @@
+{
+  "batch": "native-preview-batch-01",
+  "factorio_version": "2.1.28",
+  "prototype": "assembling-machine-1",
+  "native_name_zh": "组装机1型",
+  "native_name_en": "Assembling machine 1",
+  "native_role": "自动生产物品",
+  "variants": [
+    {
+      "id": "redgold",
+      "label": "红金机械教方案",
+      "animation": "graphics/entity/assembling-machine-1-anim.png",
+      "icon": "graphics/icons/assembling-machine-1.png",
+      "mod": "mod"
+    },
+    {
+      "id": "blackiron",
+      "label": "黑铁工业机械教方案",
+      "animation": "graphics/entity/assembling-machine-1-anim-b.png",
+      "icon": "graphics/icons/assembling-machine-1-b.png",
+      "mod": "mod-blackiron"
+    }
+  ],
+  "preserved_native_contract": [
+    "base layer",
+    "shadow layer",
+    "status light",
+    "collision box",
+    "selection box",
+    "interfaces",
+    "scale 0.5",
+    "frame 140x158",
+    "frame count 64"
+  ],
+  "status": "static preview only, no Factorio runtime acceptance yet",
+  "additional_assets": [
+    {
+      "prototype": "stone-furnace",
+      "native_name_zh": "石炉",
+      "native_name_en": "Stone furnace",
+      "role": "冶炼矿石和基础材料",
+      "variant": "国教野战石炉方案",
+      "main": "stone-furnace/graphics/entity/stone-furnace.png",
+      "icon": "stone-furnace/graphics/icons/stone-furnace.png",
+      "native_shadow": "Factorio base stone-furnace-shadow.png",
+      "status": "static preview only"
+    },
+    {
+      "prototype": "steel-furnace",
+      "native_name_zh": "钢炉",
+      "native_name_en": "Steel furnace",
+      "role": "高温冶炼矿石和基础材料",
+      "variant": "机械教重型钢炉方案",
+      "main": "steel-furnace/graphics/entity/steel-furnace.png",
+      "icon": "steel-furnace/graphics/icons/steel-furnace.png",
+      "native_shadow": "Factorio base steel-furnace-shadow.png",
+      "status": "static preview only",
+      "angle_contract": "native steel-furnace isometric three-quarter view",
+      "angle_revision": "2026-12-30"
+    },
+    {
+      "prototype": "electric-furnace",
+      "native_name_zh": "电炉",
+      "native_name_en": "Electric furnace",
+      "role": "使用电力冶炼矿石和基础材料",
+      "variant": "机械教电弧熔炉方案",
+      "main": "electric-furnace/graphics/entity/electric-furnace.png",
+      "icon": "electric-furnace/graphics/icons/electric-furnace.png",
+      "native_shadow": "Factorio base electric-furnace-shadow.png",
+      "status": "static preview only"
+    },
+    {
+      "prototype": "lab",
+      "native_name_zh": "研究中心",
+      "native_name_en": "Lab",
+      "role": "研究科技和推进技术",
+      "variant": "国教行政研究圣所方案",
+      "main": "lab/graphics/entity/lab.png",
+      "icon": "lab/graphics/icons/lab.png",
+      "native_shadow": "Factorio base lab-shadow.png",
+      "status": "static preview only"
+    },
+    {
+      "prototype": "inserter",
+      "native_name_zh": "电力机械臂",
+      "native_name_en": "Inserter",
+      "role": "抓取并转移物品",
+      "variant": "机械教电力机械臂方案",
+      "main": "inserter/graphics/entity/inserter-platform.png",
+      "hand_base": "inserter/graphics/entity/inserter-hand-base.png",
+      "hand_open": "inserter/graphics/entity/inserter-hand-open.png",
+      "hand_closed": "inserter/graphics/entity/inserter-hand-closed.png",
+      "icon": "inserter/graphics/icons/inserter.png",
+      "native_shadow": "Factorio base inserter hand shadows",
+      "status": "static preview only",
+      "angle_contract": "native inserter attachment and platform state contract",
+      "frame_contract": "platform 4 states, hand 32x136 and 72x164"
+    }
+  ],
+  "faction_variants": [
+    {
+      "id": "assembling-machine-1-astartes",
+      "label": "阿斯塔特军械铸造方案",
+      "faction": "阿斯塔特",
+      "native_name_zh": "组装机1型",
+      "native_name_en": "Assembling machine 1",
+      "role": "自动生产物品",
+      "animation": "faction-variants/assembling-machine-1-astartes/graphics/entity/assembling-machine-1-anim.png",
+      "icon": "faction-variants/assembling-machine-1-astartes/graphics/icons/assembling-machine-1.png",
+      "mod": "faction-variants/assembling-machine-1-astartes",
+      "status": "static preview only"
+    },
+    {
+      "id": "assembling-machine-1-ecclesiarchy",
+      "label": "国教研究铸造圣坛方案",
+      "faction": "国教",
+      "native_name_zh": "组装机1型",
+      "native_name_en": "Assembling machine 1",
+      "role": "自动生产物品",
+      "animation": "faction-variants/assembling-machine-1-ecclesiarchy/graphics/entity/assembling-machine-1-anim.png",
+      "icon": "faction-variants/assembling-machine-1-ecclesiarchy/graphics/icons/assembling-machine-1.png",
+      "mod": "faction-variants/assembling-machine-1-ecclesiarchy",
+      "status": "static preview only"
+    },
+    {
+      "id": "assembling-machine-1-astra-militarum",
+      "label": "星界军野战工坊方案",
+      "faction": "星界军",
+      "native_name_zh": "组装机1型",
+      "native_name_en": "Assembling machine 1",
+      "role": "自动生产物品",
+      "animation": "faction-variants/assembling-machine-1-astra-militarum/graphics/entity/assembling-machine-1-anim.png",
+      "icon": "faction-variants/assembling-machine-1-astra-militarum/graphics/icons/assembling-machine-1.png",
+      "mod": "faction-variants/assembling-machine-1-astra-militarum",
+      "status": "static preview only"
+    },
+    {
+      "id": "stone-furnace-astartes",
+      "label": "阿斯塔特野战石炉方案",
+      "faction": "阿斯塔特",
+      "native_name_zh": "石炉",
+      "native_name_en": "Stone furnace",
+      "role": "冶炼矿石和基础材料",
+      "animation": "faction-variants/stone-furnace-astartes/graphics/entity/stone-furnace.png",
+      "icon": "faction-variants/stone-furnace-astartes/graphics/icons/stone-furnace.png",
+      "mod": "faction-variants/stone-furnace-astartes",
+      "status": "static preview only"
+    },
+    {
+      "id": "stone-furnace-ecclesiarchy",
+      "label": "国教圣坛石炉方案",
+      "faction": "国教",
+      "native_name_zh": "石炉",
+      "native_name_en": "Stone furnace",
+      "role": "冶炼矿石和基础材料",
+      "animation": "faction-variants/stone-furnace-ecclesiarchy/graphics/entity/stone-furnace.png",
+      "icon": "faction-variants/stone-furnace-ecclesiarchy/graphics/icons/stone-furnace.png",
+      "mod": "faction-variants/stone-furnace-ecclesiarchy",
+      "status": "static preview only"
+    },
+    {
+      "id": "stone-furnace-astra-militarum",
+      "label": "星界军野战石炉方案",
+      "faction": "星界军",
+      "native_name_zh": "石炉",
+      "native_name_en": "Stone furnace",
+      "role": "冶炼矿石和基础材料",
+      "animation": "faction-variants/stone-furnace-astra-militarum/graphics/entity/stone-furnace.png",
+      "icon": "faction-variants/stone-furnace-astra-militarum/graphics/icons/stone-furnace.png",
+      "mod": "faction-variants/stone-furnace-astra-militarum",
+      "status": "static preview only"
+    },
+    {
+      "id": "steel-furnace-astartes",
+      "label": "阿斯塔特重型钢炉方案",
+      "faction": "阿斯塔特",
+      "native_name_zh": "钢炉",
+      "native_name_en": "Steel furnace",
+      "role": "高温冶炼矿石和基础材料",
+      "animation": "faction-variants/steel-furnace-astartes/graphics/entity/steel-furnace.png",
+      "icon": "faction-variants/steel-furnace-astartes/graphics/icons/steel-furnace.png",
+      "mod": "faction-variants/steel-furnace-astartes",
+      "status": "static preview only",
+      "angle_contract": "native steel-furnace isometric three-quarter view",
+      "angle_revision": "2026-12-30"
+    },
+    {
+      "id": "steel-furnace-ecclesiarchy",
+      "label": "国教圣坛重型钢炉方案",
+      "faction": "国教",
+      "native_name_zh": "钢炉",
+      "native_name_en": "Steel furnace",
+      "role": "高温冶炼矿石和基础材料",
+      "animation": "faction-variants/steel-furnace-ecclesiarchy/graphics/entity/steel-furnace.png",
+      "icon": "faction-variants/steel-furnace-ecclesiarchy/graphics/icons/steel-furnace.png",
+      "mod": "faction-variants/steel-furnace-ecclesiarchy",
+      "status": "static preview only",
+      "angle_contract": "native steel-furnace isometric three-quarter view",
+      "angle_revision": "2026-12-30"
+    },
+    {
+      "id": "steel-furnace-astra-militarum",
+      "label": "星界军野战重型钢炉方案",
+      "faction": "星界军",
+      "native_name_zh": "钢炉",
+      "native_name_en": "Steel furnace",
+      "role": "高温冶炼矿石和基础材料",
+      "animation": "faction-variants/steel-furnace-astra-militarum/graphics/entity/steel-furnace.png",
+      "icon": "faction-variants/steel-furnace-astra-militarum/graphics/icons/steel-furnace.png",
+      "mod": "faction-variants/steel-furnace-astra-militarum",
+      "status": "static preview only",
+      "angle_contract": "native steel-furnace isometric three-quarter view",
+      "angle_revision": "2026-12-30"
+    }
+  ]
+}

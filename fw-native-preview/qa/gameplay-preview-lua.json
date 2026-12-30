@@ -1,0 +1,19 @@
+{
+  "status": "partially_written_runtime_screenshots",
+  "capture_method": "game.take_screenshot",
+  "runtime": "external-runtime/capture-20261230-001332-129",
+  "log": "factorio-current.log",
+  "images": [
+    "art-prototype/fw-native-preview/qa/gameplay-preview-lua/gameplay-zoom-0_5.png",
+    "art-prototype/fw-native-preview/qa/gameplay-preview-lua/gameplay-zoom-1_0.png",
+    "art-prototype/fw-native-preview/qa/gameplay-preview-lua/gameplay-zoom-2_0.png"
+  ],
+  "zooms": [
+    0.5,
+    1,
+    2
+  ],
+  "note": "Screenshots rendered by Factorio, without desktop window capture or input takeover.",
+  "validation": "0.5 empty, 1.0 truncated, 2.0 complete",
+  "style_verdict": "v0.2 does not match Factorio native style"
+}
