@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 680" role="img" aria-labelledby="title desc">
+  <title id="title">铸造世界六步战役循环</title>
+  <desc id="desc">勘测、铸造、集结、下令、维持、扩张围绕帝国前进铸造区循环</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0b1112"/><stop offset="1" stop-color="#1e2b2b"/></linearGradient>
+    <linearGradient id="core" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#8e332d"/><stop offset="1" stop-color="#3f1e1c"/></linearGradient>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#d5ad62"/></marker>
+    <filter id="glow"><feGaussianBlur stdDeviation="5" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <rect width="1200" height="680" fill="url(#bg)"/>
+  <path d="M160 145 C360 35 840 35 1040 145 C1150 215 1150 465 1040 535 C840 645 360 645 160 535 C50 465 50 215 160 145Z" fill="none" stroke="#2b3b3a" stroke-width="2" stroke-dasharray="8 12"/>
+  <g fill="none" stroke="#d5ad62" stroke-width="3" marker-end="url(#arrow)" opacity=".85">
+    <path d="M274 182 C390 105 520 95 590 118"/><path d="M724 118 C810 95 920 115 982 182"/>
+    <path d="M1052 276 C1090 355 1082 420 1025 470"/><path d="M895 548 C775 610 670 616 610 580"/>
+    <path d="M490 580 C380 610 265 590 194 505"/><path d="M124 420 C95 330 115 244 175 200"/>
+  </g>
+  <g font-family="Segoe UI,Microsoft YaHei,sans-serif" text-anchor="middle">
+    <g><circle cx="210" cy="166" r="74" fill="#172526" stroke="#82b6ca" stroke-width="3"/><text x="210" y="158" fill="#d5ad62" font-size="18" font-weight="700">01 · 勘测</text><text x="210" y="184" fill="#a6aaa0" font-size="14">资源 / 虫巢 / 路径</text></g>
+    <g><circle cx="650" cy="116" r="74" fill="#172526" stroke="#d5ad62" stroke-width="3"/><text x="650" y="108" fill="#d5ad62" font-size="18" font-weight="700">02 · 铸造</text><text x="650" y="134" fill="#a6aaa0" font-size="14">军需 / 电力 / 物流</text></g>
+    <g><circle cx="990" cy="210" r="74" fill="#172526" stroke="#d5ad62" stroke-width="3"/><text x="990" y="202" fill="#d5ad62" font-size="18" font-weight="700">03 · 集结</text><text x="990" y="228" fill="#a6aaa0" font-size="14">兵营 / 小队 / 上限</text></g>
+    <g><circle cx="1010" cy="482" r="74" fill="#172526" stroke="#b74e43" stroke-width="3"/><text x="1010" y="474" fill="#d5ad62" font-size="18" font-weight="700">04 · 下令</text><text x="1010" y="500" fill="#a6aaa0" font-size="14">目标 / 进攻 / 召回</text></g>
+    <g><circle cx="540" cy="574" r="74" fill="#172526" stroke="#b74e43" stroke-width="3"/><text x="540" y="566" fill="#d5ad62" font-size="18" font-weight="700">05 · 维持</text><text x="540" y="592" fill="#a6aaa0" font-size="14">补给 / 故障 / 战报</text></g>
+    <g><circle cx="180" cy="480" r="74" fill="#172526" stroke="#71c49e" stroke-width="3"/><text x="180" y="472" fill="#d5ad62" font-size="18" font-weight="700">06 · 扩张</text><text x="180" y="498" fill="#a6aaa0" font-size="14">前线 / 科技 / 新矿区</text></g>
+    <circle cx="600" cy="340" r="116" fill="url(#core)" stroke="#d5ad62" stroke-width="4" filter="url(#glow)"/>
+    <text x="600" y="326" fill="#f2efe6" font-size="23" font-weight="700">帝国前进铸造区</text>
+    <text x="600" y="358" fill="#ead7a8" font-size="15">Factorio 工业系统 + Robot Army 编队</text>
+    <text x="600" y="384" fill="#ead7a8" font-size="14">每次扩张都必须兑现军需、路径和存档</text>
+  </g>
+</svg>
