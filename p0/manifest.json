@@ -1,11 +1,11 @@
 {
   "product": "Forge World Unified P0 Console",
-  "version": "0.8.0",
-  "git_commit": "a2785c6",
-  "published_at": "2026-12-30T23:24:17+08:00",
+  "version": "0.9.0",
+  "git_commit": "a038b6d",
+  "published_at": "2026-12-30T23:46:11+08:00",
   "pages_url": "https://nobu-xin.github.io/factorio-forge-world-art-site/p0/",
   "oss_url": "https://nobu-s.oss-cn-shenzhen.aliyuncs.com/p0/inbox/unified-p0-release/index.html",
-  "page_sha256": "A1D02677D905ADB37D89A4FE5F5ED2C3481A629BE133B7430066B556B5BE8A51",
+  "page_sha256": "B8D64035CAFB1E2C5B297FFD61C20FEEF50576AD9B1148F0287D6F57A38D7AB7",
   "assets": [
     "assets/campaign-loop.svg",
     "assets/system-stack.svg",
@@ -47,7 +47,10 @@
     "部队补给与低补给状态",
     "公网子页面批注",
     "子页面哈希定位",
-    "批注本地持久化"
+    "批注本地持久化",
+    "GitHub Issue 共享批注",
+    "共享评论按子页面过滤",
+    "朋友可见批注"
   ],
   "manifest_commit": "89854a8"
 }
