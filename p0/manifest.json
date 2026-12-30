@@ -1,14 +1,18 @@
 {
   "product": "Forge World Unified P0 Console",
-  "version": "0.2.0",
-  "git_commit": "b358d9d",
-  "published_at": "2026-12-30T22:21:58+08:00",
+  "version": "0.3.0",
+  "git_commit": "f3b5915",
+  "published_at": "2026-12-30T22:33:44+08:00",
   "pages_url": "https://nobu-xin.github.io/factorio-forge-world-art-site/p0/",
   "oss_url": "https://nobu-s.oss-cn-shenzhen.aliyuncs.com/p0/inbox/unified-p0-release/index.html",
-  "page_sha256": "A898516C1A964D9AB55EF8F1E23F4FE3CC58D77B276D5A1543E1007948C54D5A",
+  "page_sha256": "99863E9F3B2390CF579FE54BAC57122C588DDEED8896D08BBEA3CB26600C3CCC",
   "assets": [
     "assets/campaign-loop.svg",
-    "assets/system-stack.svg"
+    "assets/system-stack.svg",
+    "assets/campaign-map.svg",
+    "assets/stc-discovery.svg",
+    "assets/event-risk.svg",
+    "assets/faction-relations.svg"
   ],
   "status": "public-preview",
   "credentials_included": false,
@@ -25,9 +29,8 @@
     "战役任务链",
     "资源循环",
     "STC 模板事件",
-    "基因窃取者渗透事件"
+    "基因窃取者渗透事件",
+    "策划图示参考库"
   ],
-  "manifest_commit": "0c0fb0a"
+  "manifest_commit": "pending"
 }
-
-
