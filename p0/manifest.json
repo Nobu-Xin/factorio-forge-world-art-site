@@ -1,16 +1,32 @@
 {
   "product": "Forge World Unified P0 Console",
-  "version": "0.1.1",
-  "git_commit": "1a2b73b",
-  "published_at": "2026-12-30T22:11:26+08:00",
+  "version": "0.2.0",
+  "git_commit": "b358d9d",
+  "published_at": "2026-12-30T22:21:58+08:00",
   "pages_url": "https://nobu-xin.github.io/factorio-forge-world-art-site/p0/",
   "oss_url": "https://nobu-s.oss-cn-shenzhen.aliyuncs.com/p0/inbox/unified-p0-release/index.html",
-  "page_sha256": "C373BBB66CACC126CC11531A6E376B6EDD37EFF18F79E4FB4100EBF6B56D657C",
-  "assets": ["assets/campaign-loop.svg", "assets/system-stack.svg"],
+  "page_sha256": "A898516C1A964D9AB55EF8F1E23F4FE3CC58D77B276D5A1543E1007948C54D5A",
+  "assets": [
+    "assets/campaign-loop.svg",
+    "assets/system-stack.svg"
+  ],
   "status": "public-preview",
   "credentials_included": false,
   "source_of_truth": "GitHub repository commit",
-  "scope": ["玩法重设计", "技术基线", "原生美术计划", "验收矩阵", "交接规则", "玩法附图"],
-  "manifest_commit": "e61a2d2"
+  "scope": [
+    "玩法重设计",
+    "技术基线",
+    "原生美术计划",
+    "验收矩阵",
+    "交接规则",
+    "玩法附图",
+    "阵营档案",
+    "科技树",
+    "战役任务链",
+    "资源循环",
+    "STC 模板事件",
+    "基因窃取者渗透事件"
+  ],
+  "manifest_commit": "pending"
 }
 
