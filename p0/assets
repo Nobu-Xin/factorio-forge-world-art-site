@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 620" role="img" aria-labelledby="title desc">
+  <title id="title">铸造世界系统分层</title>
+  <desc id="desc">从 Factorio 原生工业到底层依赖、指挥面板、前线状态和美术替换的系统分层</desc>
+  <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0b1112"/><stop offset="1" stop-color="#1f2d2d"/></linearGradient><marker id="up" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#d5ad62"/></marker></defs>
+  <rect width="1200" height="620" fill="url(#bg)"/>
+  <g font-family="Segoe UI,Microsoft YaHei,sans-serif">
+    <text x="72" y="64" fill="#d5ad62" font-size="24" font-weight="700">统一 P0 的系统契约</text>
+    <text x="72" y="92" fill="#a6aaa0" font-size="15">每层都能独立验收，向上提供稳定接口，向下不破坏 Factorio 原生语义</text>
+    <g><rect x="72" y="470" width="1056" height="84" rx="4" fill="#192b2c" stroke="#71c49e" stroke-width="2"/><text x="104" y="507" fill="#71c49e" font-size="18" font-weight="700">L1 · Factorio 原生工业</text><text x="104" y="535" fill="#cbd2ca" font-size="14">采矿、传送带、电力、配方、科技、地图、存档</text><text x="1000" y="521" text-anchor="end" fill="#a6aaa0" font-size="13">不可破坏的地基</text></g>
+    <g><rect x="72" y="365" width="1056" height="84" rx="4" fill="#202b2a" stroke="#82b6ca" stroke-width="2"/><text x="104" y="402" fill="#82b6ca" font-size="18" font-weight="700">L2 · 军需与编队</text><text x="104" y="430" fill="#cbd2ca" font-size="14">forge-muster 生产、Robot Army 小队、部署上限、补给库存</text><text x="1000" y="416" text-anchor="end" fill="#a6aaa0" font-size="13">P1 造兵闭环</text></g>
+    <g><rect x="72" y="260" width="1056" height="84" rx="4" fill="#2b2922" stroke="#d5ad62" stroke-width="2"/><text x="104" y="297" fill="#d5ad62" font-size="18" font-weight="700">L3 · 指挥与战线</text><text x="104" y="325" fill="#cbd2ca" font-size="14">fw-command 目标、Attack、Stop、Recall、故障状态和战报</text><text x="1000" y="311" text-anchor="end" fill="#a6aaa0" font-size="13">P2 / P3 放行门</text></g>
+    <g><rect x="72" y="155" width="1056" height="84" rx="4" fill="#302321" stroke="#b74e43" stroke-width="2"/><text x="104" y="192" fill="#b74e43" font-size="18" font-weight="700">L4 · 终局火力</text><text x="104" y="220" fill="#cbd2ca" font-size="14">重炮平台、重炮机甲、列车炮，继承生产、弹药、冷却和召回接口</text><text x="1000" y="206" text-anchor="end" fill="#a6aaa0" font-size="13">P4 可选扩展</text></g>
+    <g><rect x="72" y="50" width="1056" height="84" rx="4" fill="#332821" stroke="#d5ad62" stroke-width="2"/><text x="104" y="87" fill="#d5ad62" font-size="18" font-weight="700">L5 · 原生美术</text><text x="104" y="115" fill="#cbd2ca" font-size="14">建筑、物流、能源、防御、单位、敌人、装备和图标，保留尺寸、接口、阴影和功能可读性</text><text x="1000" y="101" text-anchor="end" fill="#a6aaa0" font-size="13">P5 并行轨道</text></g>
+  </g>
+  <g stroke="#d5ad62" stroke-width="3" marker-end="url(#up)" opacity=".8"><path d="M1120 470V450"/><path d="M1120 365V345"/><path d="M1120 260V240"/><path d="M1120 155V135"/></g>
+</svg>
