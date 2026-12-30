@@ -26,4 +26,4 @@
     <text x="600" y="358" fill="#ead7a8" font-size="15">Factorio 工业系统 + Robot Army 编队</text>
     <text x="600" y="384" fill="#ead7a8" font-size="14">每次扩张都必须兑现军需、路径和存档</text>
   </g>
-</svg>
+<text x="60" y="650" fill="#e5ddcd" font-family="Segoe UI,Microsoft YaHei,sans-serif" font-size="13">示意图 · 仅供参考理解。系统结构不代表最终实机表现。</text></svg>

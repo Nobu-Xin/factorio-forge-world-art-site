@@ -13,4 +13,4 @@
     <g><rect x="72" y="50" width="1056" height="84" rx="4" fill="#332821" stroke="#d5ad62" stroke-width="2"/><text x="104" y="87" fill="#d5ad62" font-size="18" font-weight="700">L5 · 原生美术</text><text x="104" y="115" fill="#cbd2ca" font-size="14">建筑、物流、能源、防御、单位、敌人、装备和图标，保留尺寸、接口、阴影和功能可读性</text><text x="1000" y="101" text-anchor="end" fill="#a6aaa0" font-size="13">P5 并行轨道</text></g>
   </g>
   <g stroke="#d5ad62" stroke-width="3" marker-end="url(#up)" opacity=".8"><path d="M1120 470V450"/><path d="M1120 365V345"/><path d="M1120 260V240"/><path d="M1120 155V135"/></g>
-</svg>
+<text x="60" y="650" fill="#e5ddcd" font-family="Segoe UI,Microsoft YaHei,sans-serif" font-size="13">示意图 · 仅供参考理解。系统结构不代表最终实机表现。</text></svg>
