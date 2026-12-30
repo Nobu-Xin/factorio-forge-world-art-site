@@ -11,5 +11,6 @@
   "credentials_included": false,
   "source_of_truth": "GitHub repository commit",
   "scope": ["玩法重设计", "技术基线", "原生美术计划", "验收矩阵", "交接规则", "玩法附图"],
-  "manifest_commit": "pending"
+  "manifest_commit": "e61a2d2"
 }
+
