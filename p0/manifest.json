@@ -1,18 +1,19 @@
 {
   "product": "Forge World Unified P0 Console",
-  "version": "0.3.0",
-  "git_commit": "f3b5915",
-  "published_at": "2026-12-30T22:33:44+08:00",
+  "version": "0.4.0",
+  "git_commit": "261613d",
+  "published_at": "2026-12-30T22:41:13+08:00",
   "pages_url": "https://nobu-xin.github.io/factorio-forge-world-art-site/p0/",
   "oss_url": "https://nobu-s.oss-cn-shenzhen.aliyuncs.com/p0/inbox/unified-p0-release/index.html",
-  "page_sha256": "99863E9F3B2390CF579FE54BAC57122C588DDEED8896D08BBEA3CB26600C3CCC",
+  "page_sha256": "D0BAFFD7C87953318FDE359F2C3532ECC60CFE1E097015F8F802EA5420563E4D",
   "assets": [
     "assets/campaign-loop.svg",
     "assets/system-stack.svg",
     "assets/campaign-map.svg",
     "assets/stc-discovery.svg",
     "assets/event-risk.svg",
-    "assets/faction-relations.svg"
+    "assets/faction-relations.svg",
+    "assets/threat-escalation.svg"
   ],
   "status": "public-preview",
   "credentials_included": false,
@@ -30,8 +31,11 @@
     "资源循环",
     "STC 模板事件",
     "基因窃取者渗透事件",
-    "策划图示参考库"
+    "策划图示参考库",
+    "鸡贼威胁曲线",
+    "什一税政策开关",
+    "Space Age 换图层",
+    "40K 资源定位"
   ],
-  "manifest_commit": "6fa1e5d"
+  "manifest_commit": "pending"
 }
-
