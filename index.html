@@ -1,4 +1,4 @@
-<!doctype html>
+﻿<!doctype html>
 <html lang="zh-CN">
 <head>
 <meta charset="utf-8">
@@ -10,7 +10,7 @@
 </head>
 <body><main class="wrap">
 <header class="hero"><div><div class="eyebrow">FORGE WORLD · ART PROGRESS</div><h1>美术进度与原生换皮画廊</h1><p>跨机公网只读入口。汇总当前原生换皮覆盖、机械教与帝国混合阵营方案、静态技术验收和下一批传送带研究。页面与资源均从阿里云 OSS 加载，不依赖本机目录。</p></div><div class="stamp"><b>2026-12-30</b>同步版本<br><a href="./gallery/index.html">进入完整交互画廊 →</a></div></header>
-<section class="metrics"><div class="metric"><strong>104</strong><span>Factorio 2.1.28 原生可放置原型</span></div><div class="metric"><strong>26</strong><span>画廊视觉方案记录</span></div><div class="metric"><strong>10</strong><span>已有候选的本体</span></div><div class="metric"><strong>0</strong><span>游戏内运行验收已执行</span></div></section>
+<section class="metrics"><div class="metric"><strong>104</strong><span>Factorio 2.1.28 原生可放置原型</span></div><div class="metric"><strong>60</strong><span>画廊视觉方案记录</span></div><div class="metric"><strong>27</strong><span>已有候选的本体</span></div><div class="metric"><strong>0</strong><span>游戏内运行验收已执行</span></div></section>
 <section class="panel"><h2>当前判断</h2><div class="status pending">静态方案与结构验收持续推进，游戏内画面验收暂缓</div><p>v0.15 五栋 Robot Army 建筑作为第二阶段 Mod 专属先行样本。第一阶段已切换为 Factorio 原生美术全量换皮，范围覆盖原生建筑、物流、能源、防御、玩家与载具、虫子、装备、物品和图标。</p><div class="notice">传送带本轮没有进入画廊或 Mod 包。当前只保留 128×128 机械教概念种子，完整 20 方向 × 16 帧图集尚未制作。</div></section>
 <section class="panel"><h2>最新截图验收进展</h2><p>Windows PrintWindow 抓取层曾产生全黑图，不能作为画面证据。已新增 Factorio 运行时截图方案，直接由游戏生成 0.5、1.0、2.0 三档 PNG。</p><p><span class="status pending">当前结论</span> 现有 Lua 证据为部分写入，2.0 档完整，v0.2 仍不匹配 Factorio 原生风格。脚本已修复暂停状态和 `table.deepcopy` 兼容问题，但修复后尚未再次启动游戏。</p><p><a href="./fw-native-preview/qa/黑屏原因与截图改进说明.md">查看黑屏原因与改进记录 →</a></p></section>
 <section class="panel"><h2>已完成的原生换皮候选</h2><p>当前画廊保留最终候选、明显不同的机械教基线和阿斯塔特专门方案。点击图片可进入完整画廊查看筛选、排序、原生作用和技术状态。</p><div class="cards">
@@ -22,11 +22,11 @@
 <section class="grid"><div class="panel"><h2>技术验收</h2><p><span class="status">通过</span> PNG 尺寸、RGBA、alpha bbox、阴影和 Lua 覆盖字段检查</p><p><span class="status">通过</span> 原生契约、接口和结构字段保留</p><p><span class="status">通过</span> 静态批次独立盲审</p><p><span class="status pending">暂缓</span> Factorio 运行时验收，按用户要求集中进行</p></div><div class="panel"><h2>风格规则</h2><p>混合帝国军用体系以红金为主色、黑铁为底。机械教使用深红、旧黄铜和机械结构，阿斯塔特加入深红装甲和克制徽记，国教加入骨白封蜡，星界军加入橄榄灰和帆布绑带。</p><p>颜色用于识别和功能反馈，结构与材质负责区分阵营，避免简单整体换色。</p></div><div class="panel"><h2>验收边界</h2><p>本页展示的是静态研究和资源预览。真实地面贴地效果、接口可视位置、镜头缩放和窗口截图仍需本机图形验收。</p><p>未获再分发许可的战锤原图、拆包素材和字体不进入公开分享包。</p></div></section>
 <section class="panel"><h2>跨机资源入口</h2><div class="links">
 <a class="link" href="./gallery/index.html">完整交互画廊<small>按建筑种类、本体标识、阵营、设计语言筛选与排序</small></a>
-<a class="link" href="./batch-01/README.md">原生换皮批次 01<small>组装机1型、石炉、钢炉、电炉、研究中心及技术盲审</small></a>
+<a class="link" href="./batch-01/README.md">原生换皮批次 01<small>新增采矿机、机械臂、闸门、核反应堆、火箭发射井等 49 项原生换皮资产</small></a>
 <a class="link" href="./fw-native-preview/README.md">fw-native-preview 0.2.0<small>Robot Army 兵营原生替换先行样本与静态 QA</small></a>
 <a class="link" href="./fw-native-preview/qa/gameplay-preview-lua/gameplay-zoom-2_0.png">运行时截图证据<small>Factorio 直接生成的 2.0 缩放 PNG，目录内同时保留 0.5 和 1.0</small></a>
 <a class="link" href="./fw-native-preview/qa/黑屏原因与截图改进说明.md">截图改进记录<small>PrintWindow 黑屏原因、Lua 截图方案和当前阻塞</small></a>
-<a class="link" href="./docs/原生换皮覆盖进度-20261230.md">覆盖进度报告<small>104 个原生本体、26 个视觉方案、下一批次顺序</small></a>
+<a class="link" href="./docs/原生换皮覆盖进度-20261230.md">覆盖进度报告<small>104 个原生本体、60 个视觉方案、27 个已有候选本体与新增批次顺序</small></a>
 <a class="link" href="./docs/交付索引-20261229.md">交付索引<small>画廊、批次 01、候选保留规则和验收边界</small></a>
 <a class="link" href="./docs/战锤游戏美术参考转绘规范-20261230.md">战锤转绘规范<small>Mechanicus、Darktide、Space Marine 2 的原创转译规则</small></a>
 <a class="link" href="./docs/传送带原生换皮评估-20261230.md">传送带评估<small>当前候选未达标，后续需要完整方向帧和结构可读性</small></a>
