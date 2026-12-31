@@ -1,11 +1,11 @@
 {
   "product": "Forge World Unified P0 Console",
-  "version": "1.2.0",
-  "git_commit": "d142a26",
-  "published_at": "2026-12-31T13:11:27+08:00",
+  "version": "1.2.1",
+  "git_commit": "5afdd1d",
+  "published_at": "2026-12-31T13:31:58+08:00",
   "pages_url": "https://nobu-xin.github.io/factorio-forge-world-art-site/p0/",
   "oss_url": "https://nobu-s.oss-cn-shenzhen.aliyuncs.com/p0/inbox/unified-p0-release/index.html",
-  "page_sha256": "E8CACE1F4740D595DE700C60351D674384CA91F7BCC9C564BDC6A7084B0AFEF2",
+  "page_sha256": "2F85B70A616ED6CA384C95EF030B8A02A1CEE7E009EFDC241D668AF2EA97954E",
   "assets": [
     "assets/campaign-loop.svg",
     "assets/system-stack.svg",
@@ -67,7 +67,8 @@
     "威胁里程碑图",
     "建筑四层契约图",
     "STC决策地图",
-    "P1参数契约"
+    "P1参数契约",
+    "首页视觉图册快速预览"
   ],
   "manifest_commit": "545e323"
 }
