@@ -1,7 +1,7 @@
 {
   "product": "Forge World Unified P0 Console",
   "version": "1.4.0",
-  "git_commit": "pending",
+  "git_commit": "4877156",
   "published_at": "2026-12-31T16:26:26Z",
   "pages_url": "https://nobu-xin.github.io/factorio-forge-world-art-site/p0/",
   "oss_url": "https://nobu-s.oss-cn-shenzhen.aliyuncs.com/p0/inbox/unified-p0-release/index.html",
@@ -95,5 +95,5 @@
     "帝国钷素燃料链",
     "能源分层说明"
   ],
-  "manifest_commit": "pending"
+  "manifest_commit": "4877156"
 }
