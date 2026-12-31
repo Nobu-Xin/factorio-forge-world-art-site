@@ -1,5 +1,5 @@
 {
-  "release": "native-art-batch-02-06",
+  "release": "native-art-batch-02-12",
   "version": "2026.12.31-r1",
   "source": "项目共创工作区的 art-prototype 与 art-site-public 批次目录",
   "source_account": "未提供远程上传账号元数据",
@@ -9,6 +9,12 @@
     "native-batch-04",
     "native-batch-05",
     "native-batch-06",
+    "native-batch-07",
+    "native-batch-08",
+    "native-batch-09",
+    "native-batch-10",
+    "native-batch-11",
+    "native-batch-12",
     "native-repair-preview-20261231"
   ],
   "static_review": "通过各批次独立盲审与结构检查",
@@ -37,8 +43,32 @@
       "sha256": "E271558CEC8160FD4658A8F7D013A8DE5B21ABAD8E01857BF68B8D24A7F7572B"
     },
     {
+      "path": "batch-07/fw-native-preview-batch-07-underground-belt_0.1.0.zip",
+      "sha256": "C2CA61684F06365D181D9343C688FFF3184801B5CC655D3E57A517673D79F827"
+    },
+    {
+      "path": "batch-08/fw-native-preview-batch-08-small-electric-pole_0.1.0.zip",
+      "sha256": "AA1BE1FA18C8CA9FBFD289BD24DE366A83996DE825E09B18B59527DAE825FC17"
+    },
+    {
+      "path": "batch-09/fw-native-preview-batch-09-medium-electric-pole_0.1.0.zip",
+      "sha256": "0E027D5E0B87ABE398BAE8676E76E021310AD5F1C3F19F8286F63E8A5919DDCB"
+    },
+    {
+      "path": "batch-10/fw-native-preview-batch-10-big-electric-pole_0.1.0.zip",
+      "sha256": "BD631BEB7FCAA32F1BAA50039F7391A1EC144AB22A43DF882B71D0A658C67B82"
+    },
+    {
+      "path": "batch-11/fw-native-preview-batch-11-substation_0.1.0.zip",
+      "sha256": "75E1310B26861AD8358AAD86F1281C978FB7339E6E640FB21E8397D8B2027AE4"
+    },
+    {
+      "path": "batch-12/fw-native-preview-batch-12-accumulator_0.1.0.zip",
+      "sha256": "926D3DECDA6FF24297F0D53DBE1D57CBC6586DAC5D4BD3C032D96856AF41B511"
+    },
+    {
       "path": "repair-preview/native-repair-preview-20261231.zip",
-      "sha256": "C35E73A5FD0F0A9A823D9A067A99BC9E78B869DCAEF4AAF0D90DE58D68D1BE2B"
+      "sha256": "4FF27EEB495554927053361EF802F6E06848A1F23D3E60C80D4A1AB32B990F71"
     }
   ],
   "oss": {

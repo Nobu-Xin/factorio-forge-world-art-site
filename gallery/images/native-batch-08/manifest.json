@@ -1,0 +1,27 @@
+{
+  "asset": "small-electric-pole",
+  "native_name_zh": "小型电线杆",
+  "native_name_en": "Small electric pole",
+  "entity": "images/native-batch-08/small-electric-pole.png",
+  "icon": "images/native-batch-08/small-electric-pole-icon.png",
+  "native_dimensions": {
+    "main": [
+      288,
+      220
+    ],
+    "frame": [
+      72,
+      220
+    ],
+    "icon": [
+      120,
+      64
+    ]
+  },
+  "direction_count": 4,
+  "alpha_equal_native": true,
+  "shadow": "native small-electric-pole-shadow.png remains unchanged",
+  "interfaces": "native connection_points and wire distances remain unchanged",
+  "method": "native-geometry-preserving material pass",
+  "style": "Adeptus Mechanicus power mast / electrical service"
+}
