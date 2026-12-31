@@ -1,6 +1,6 @@
 {
-  "title": "共创版本对比与批次汇集目录",
-  "catalog_version": "friend-intake-1.0.0",
+  "title": "朋友共创输入对比目录",
+  "catalog_version": "friend-intake-1.1.0",
   "generated_at": "2027-01-01",
   "current_main": {
     "workspace": "F:\\异星工厂-铸造世界",
@@ -11,129 +11,14 @@
     "release_boundary": "不把未验收美术直接当作游戏内通过"
   },
   "friend_release": {
-    "release": "native-art-batch-02-06",
-    "version": "2026.12.31-r1",
-    "source": "项目主创整理，共创朋友上传输入",
-    "oss_prefix": "oss://nobu-s/p0/inbox/art-progress-release/2026.12.31-r1/",
-    "uploaded_files": 751,
-    "uploaded_bytes": 168923307,
-    "static_review": "通过各批次独立盲审与结构检查",
-    "runtime_verification": "未验收"
+    "active_batches": 0,
+    "source": "当前没有独立朋友美术上传",
+    "oss_prefix": "oss://nobu-s/p0/inbox/friend/",
+    "uploaded_files": 0,
+    "static_review": "无待审朋友对象",
+    "runtime_verification": "不适用"
   },
-  "batches": [
-    {
-      "id": "batch-02",
-      "title": "四项修复候选",
-      "scope": "可编程扬声器、铁箱、木箱、钢箱",
-      "score": "静态盲审通过",
-      "status": "静态通过 · 实机未验收",
-      "version": "native-art-batch-02-06 / 2026.12.31-r1",
-      "review": "../../batch-02/技术盲审-四项修复-20261231.md",
-      "readme": "../../batch-02/README.md",
-      "artifact": "../../batch-02/fw-native-preview-batch-02-four-assets_0.1.0.zip",
-      "evidence": "../../batch-02/四项原生对照-20261231.png",
-      "next": "在合法 Factorio 2.1.28 环境逐项确认图标、阴影、放置和读档。",
-      "comparison": "已纳入当前官网静态画廊候选。没有合并到玩法或 Robot Army 行为代码。"
-    },
-    {
-      "id": "batch-03",
-      "title": "电源开关与信标",
-      "scope": "电源开关状态帧、信标 top/bottom 分层",
-      "score": "静态盲审通过",
-      "status": "静态通过 · 实机未验收",
-      "version": "native-art-batch-02-06 / 2026.12.31-r1",
-      "review": "../../batch-03/技术盲审-电源开关与信标-20261231.md",
-      "readme": "../../batch-03/README.md",
-      "artifact": "../../batch-03/fw-native-preview-batch-03-switch-beacon_0.1.0.zip",
-      "evidence": "../../batch-03/电源开关与信标对照-20261231.png",
-      "next": "检查状态帧切换、信标层级、阴影贴地和电路连接。",
-      "comparison": "与当前主版本的 P1 规则正交，可作为美术候选继续验收。"
-    },
-    {
-      "id": "batch-04",
-      "title": "火车站与海上泵",
-      "scope": "火车站 top/bottom、海上泵四向水面接口",
-      "score": "静态盲审通过",
-      "status": "静态通过 · 实机未验收",
-      "version": "native-art-batch-02-06 / 2026.12.31-r1",
-      "review": "../../batch-04/技术盲审-火车站与海上泵-20261231.md",
-      "readme": "../../batch-04/README.md",
-      "artifact": "../../batch-04/fw-native-preview-batch-04-train-stop-offshore-pump_0.1.0.zip",
-      "evidence": "../../batch-04/火车站海上泵修复对照-20261231.png",
-      "next": "确认车站朝向、海上泵四向接口、水面遮挡和镜头缩放。",
-      "comparison": "补强当前原生换皮覆盖，未改变物流、火车或流体语义。"
-    },
-    {
-      "id": "batch-05",
-      "title": "基础传送带",
-      "scope": "16 列 × 20 行、128×128 单帧、20 方向",
-      "score": "9.1 / 10（内部记录）",
-      "status": "静态通过 · 实机未验收",
-      "version": "native-art-batch-02-06 / 2026.12.31-r1",
-      "review": "../../batch-05/技术盲审-传送带-20261231.md",
-      "readme": "../../batch-05/README.md",
-      "artifact": "../../batch-05/fw-native-preview-batch-05-transport-belt_0.1.0.zip",
-      "evidence": "../../batch-05/传送带原生对照-20261231.png",
-      "next": "连续动画、四向连接、地下带相邻关系、缩放和阴影贴合。",
-      "comparison": "与当前主版本物流系统完全兼容于字段契约，仍需游戏内验收。"
-    },
-    {
-      "id": "batch-06",
-      "title": "基础分流器",
-      "scope": "四向、每向 32 帧、east/west top patch、图标",
-      "score": "9.1 / 10（内部记录）",
-      "status": "静态通过 · 实机未验收",
-      "version": "native-art-batch-02-06 / 2026.12.31-r1",
-      "review": "../../batch-06/技术盲审-分流器-20261231.md",
-      "readme": "../../batch-06/README.md",
-      "artifact": "../../batch-06/fw-native-preview-batch-06-splitter_0.1.0.zip",
-      "evidence": "../../batch-06/分流器原生对照-20261231.png",
-      "next": "确认四向放置、输入输出接口、patch 遮挡、相邻传送带和地面阴影。",
-      "comparison": "保留分流逻辑、信号条件、碰撞和选择框，只替换视觉层。"
-    },
-    {
-      "id": "batch-07",
-      "title": "地下传送带",
-      "scope": "4×4 结构图集、back/front patch、地下箭头和图标",
-      "score": "9.0 / 10（内部记录）",
-      "status": "待远端来源确认 · 静态资料已有 · 实机未验收",
-      "version": "native-art-batch-07 / 2026.12.31-r1",
-      "review": "../../batch-07/技术盲审-地下传送带-20261231.md",
-      "readme": "../../batch-07/README.md",
-      "artifact": "../../batch-07/fw-native-preview-batch-07-underground-belt_0.1.0.zip",
-      "evidence": "../../batch-07/地下传送带原生对照-20261231.png",
-      "next": "确认 direction_in/out、side loading、前后补丁遮挡、地下箭头、普通传送带连接、最大距离和缩放。",
-      "comparison": "页面保留为候选记录，但本次远端朋友 Inbox 检测没有确认到该批次对象，不能视为新朋友上传或正式发布。"
-    },
-    {
-      "id": "batch-08",
-      "title": "小型电线杆",
-      "scope": "4方向主图、120×64 图标、原生阴影和电网接口",
-      "score": "9.1 / 10（内部记录）",
-      "status": "待远端来源确认 · 静态资料已有 · 实机未验收",
-      "version": "native-art-batch-08 / 2026.12.31-r1",
-      "review": "../../batch-08/技术盲审-小型电线杆-20261231.md",
-      "readme": "../../batch-08/README.md",
-      "artifact": "../../batch-08/fw-native-preview-batch-08-small-electric-pole_0.1.0.zip",
-      "evidence": "../../batch-08/小型电线杆原生对照-20261231.png",
-      "next": "先补齐朋友上传 manifest 的来源展示名、上传时间和 OSS 对象路径，再确认四方向线缆端点、供电范围、阴影、反射和缩放。",
-      "comparison": "页面保留为候选记录，但本次远端朋友 Inbox 检测没有确认到该批次对象，不能视为新朋友上传或正式发布。"
-    },
-    {
-      "id": "repair-preview",
-      "title": "原生修复审查包",
-      "scope": "原图、阴影叠合和尺寸审查证据",
-      "score": "审查包",
-      "status": "仅供审查 · 不直接合入",
-      "version": "native-repair-preview-20261231",
-      "review": "../../docs/原生换皮覆盖进度-20261230.md",
-      "readme": "../../fw-native-preview/README.md",
-      "artifact": "../../native-repair-preview-20261231.zip",
-      "evidence": "../../fw-native-preview/qa/gameplay-preview-lua/gameplay-zoom-2_0.png",
-      "next": "由维护者选择通过静态门槛的资产，再进入具体批次子页。",
-      "comparison": "用于发现黑底扩散、阴影和多帧风险，不作为最终游戏素材。"
-    }
-  ],
+  "batches": [],
   "future_rule": {
     "inbox_prefix": "oss://nobu-s/p0/inbox/friend/<batch-id>/<version>/",
     "public_page": "https://nobu-xin.github.io/factorio-forge-world-art-site/p0/friend-compare.html",
@@ -144,5 +29,23 @@
       "artifact.zip 或整理后的资源目录"
     ],
     "publish_gate": "维护者静态审查、来源与许可核对、哈希登记后，才生成官网子页；实机验收通过前保持未验收"
+  },
+  "reclassified_art_batches": {
+    "source_thread": "铸造世界｜美术风格与原生美术替换研究",
+    "batches": [
+      "batch-02",
+      "batch-03",
+      "batch-04",
+      "batch-05",
+      "batch-06",
+      "batch-07",
+      "batch-08",
+      "batch-09",
+      "batch-10",
+      "batch-11",
+      "batch-12"
+    ],
+    "destination": "美术画廊与原生建筑静态验收",
+    "latest": "native-batch-12 · 蓄电器 · 静态盲审 9.1/10"
   }
 }
