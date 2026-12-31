@@ -78,8 +78,8 @@
     "uploaded_files": 751,
     "uploaded_bytes": 168923307,
     "acl": "继承 Bucket",
-    "upload_status": "pending_resync",
-    "verification": "等待本次版本上传后复核 HTTP 入口与清单"
+    "upload_status": "blocked_invalid_access_key",
+    "verification": "ossutil 已尝试连接，服务返回 InvalidAccessKeyId；当前环境变量是占位值，未写入对象。GitHub Pages 已同步。"
   },
   "source_thread": {
     "title": "铸造世界｜美术风格与原生美术替换研究",
