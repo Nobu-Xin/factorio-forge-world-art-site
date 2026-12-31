@@ -1,0 +1,50 @@
+[
+  {
+    "asset": "power-switch",
+    "entity": "images/native-batch-03/power-switch.png",
+    "native": "images/native-base/power-switch.png",
+    "shadow": "images/native-base/power-switch-shadow.png",
+    "size": [
+      336,
+      414
+    ],
+    "alpha_bbox": [
+      0,
+      0,
+      336,
+      414
+    ]
+  },
+  {
+    "asset": "beacon-top",
+    "entity": "images/native-batch-03/beacon-top.png",
+    "native": "images/native-base/beacon-top.png",
+    "shadow": "images/native-base/beacon-shadow.png",
+    "size": [
+      96,
+      140
+    ],
+    "alpha_bbox": [
+      0,
+      0,
+      95,
+      139
+    ]
+  },
+  {
+    "asset": "beacon-bottom",
+    "entity": "images/native-batch-03/beacon-bottom.png",
+    "native": "images/native-base/beacon-bottom.png",
+    "shadow": "images/native-base/beacon-shadow.png",
+    "size": [
+      212,
+      192
+    ],
+    "alpha_bbox": [
+      0,
+      0,
+      211,
+      192
+    ]
+  }
+]

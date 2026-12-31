@@ -1,0 +1,126 @@
+[
+  {
+    "asset": "train-stop-top",
+    "entity": "images/native-batch-04/train-stop-top.png",
+    "native": "images/native-base/train-stop-top.png",
+    "shadow_or_reflection": "images/native-base/train-stop-shadow.png",
+    "size": [
+      1248,
+      306
+    ],
+    "alpha_bbox": [
+      0,
+      0,
+      1163,
+      305
+    ]
+  },
+  {
+    "asset": "train-stop-bottom",
+    "entity": "images/native-batch-04/train-stop-bottom.png",
+    "native": "images/native-base/train-stop-bottom.png",
+    "shadow_or_reflection": "images/native-base/train-stop-shadow.png",
+    "size": [
+      560,
+      291
+    ],
+    "alpha_bbox": [
+      13,
+      0,
+      560,
+      291
+    ]
+  },
+  {
+    "asset": "offshore-pump_North",
+    "entity": "images/native-batch-04/offshore-pump_North.png",
+    "native": "images/native-base/offshore-pump_North.png",
+    "shadow_or_reflection": "images/native-base/offshore-pump-reflection.png",
+    "size": [
+      720,
+      648
+    ],
+    "alpha_bbox": [
+      0,
+      1,
+      720,
+      648
+    ]
+  },
+  {
+    "asset": "offshore-pump_East",
+    "entity": "images/native-batch-04/offshore-pump_East.png",
+    "native": "images/native-base/offshore-pump_East.png",
+    "shadow_or_reflection": "images/native-base/offshore-pump-reflection.png",
+    "size": [
+      992,
+      408
+    ],
+    "alpha_bbox": [
+      0,
+      2,
+      992,
+      408
+    ]
+  },
+  {
+    "asset": "offshore-pump_South",
+    "entity": "images/native-batch-04/offshore-pump_South.png",
+    "native": "images/native-base/offshore-pump_South.png",
+    "shadow_or_reflection": "images/native-base/offshore-pump-reflection.png",
+    "size": [
+      736,
+      768
+    ],
+    "alpha_bbox": [
+      0,
+      0,
+      736,
+      768
+    ]
+  },
+  {
+    "asset": "offshore-pump_West",
+    "entity": "images/native-batch-04/offshore-pump_West.png",
+    "native": "images/native-base/offshore-pump_West.png",
+    "shadow_or_reflection": "images/native-base/offshore-pump-reflection.png",
+    "size": [
+      992,
+      408
+    ],
+    "alpha_bbox": [
+      0,
+      2,
+      992,
+      408
+    ]
+  },
+  {
+    "asset": "train-stop-icon",
+    "entity": "images/native-batch-04/train-stop-icon.png",
+    "size": [
+      120,
+      64
+    ],
+    "alpha_bbox": [
+      0,
+      0,
+      119,
+      63
+    ]
+  },
+  {
+    "asset": "offshore-pump-icon",
+    "entity": "images/native-batch-04/offshore-pump-icon.png",
+    "size": [
+      120,
+      64
+    ],
+    "alpha_bbox": [
+      0,
+      0,
+      118,
+      60
+    ]
+  }
+]

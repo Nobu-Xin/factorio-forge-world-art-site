@@ -1,0 +1,34 @@
+[
+  {
+    "asset": "programmable-speaker",
+    "main": "images/native-batch-02/programmable-speaker.png",
+    "icon": "images/native-batch-02/programmable-speaker-icon.png",
+    "shadow": "images/native-base/programmable-speaker-shadow.png",
+    "source_generated": "exec-582558f2-f438-4031-954b-499146afdd56.png",
+    "status": "candidate-v2-ready"
+  },
+  {
+    "asset": "iron-chest",
+    "main": "images/native-batch-02/iron-chest.png",
+    "icon": "images/native-batch-02/iron-chest-icon.png",
+    "shadow": "images/native-base/iron-chest-shadow.png",
+    "source_generated": "exec-bbf88fab-fcde-4c8e-8e4b-ba8f3643b521.png",
+    "status": "candidate-v2-ready"
+  },
+  {
+    "asset": "wooden-chest",
+    "main": "images/native-batch-02/wooden-chest.png",
+    "icon": "images/native-batch-02/wooden-chest-icon.png",
+    "shadow": "images/native-base/wooden-chest-shadow.png",
+    "source_generated": "exec-05371611-c4c0-472a-aad4-4871461a955d.png",
+    "status": "candidate-v2-ready"
+  },
+  {
+    "asset": "steel-chest",
+    "main": "images/native-batch-02/steel-chest.png",
+    "icon": "images/native-batch-02/steel-chest-icon.png",
+    "shadow": "images/native-base/steel-chest-shadow.png",
+    "source_generated": "exec-3ff705c9-747a-415c-9076-b66431a68d2a.png",
+    "status": "candidate-v2-ready"
+  }
+]

@@ -1,0 +1,17 @@
+{
+  "release": "native-art-batch-02-04",
+  "version": "2026.12.31-r1",
+  "source": "项目共创工作区的 art-prototype 与 art-site-public 批次目录",
+  "source_account": "未提供远程上传账号元数据",
+  "scope": ["native-batch-02", "native-batch-03", "native-batch-04", "native-repair-preview-20261231"],
+  "static_review": "通过各批次独立盲审与结构检查",
+  "runtime_verification": "未验收",
+  "runtime_note": "尚未在合法 Factorio 2.1.28 图形环境完成放置、缩放、接口、阴影和读档验收",
+  "redistribution_note": "不包含未获许可的战锤原始素材、字体或拆包资源",
+  "artifacts": [
+    {"path":"batch-02/fw-native-preview-batch-02-four-assets_0.1.0.zip","sha256":"5CB28589597569E17FCF6140EE728B190654D1500DD4B36526FF0132D0D7D1D1"},
+    {"path":"batch-03/fw-native-preview-batch-03-switch-beacon_0.1.0.zip","sha256":"F693738CE02DA33AFF0F8444534920A1EEECE6A4327189F7478404DEA8F4F7AD"},
+    {"path":"batch-04/fw-native-preview-batch-04-train-stop-offshore-pump_0.1.0.zip","sha256":"630C94F0C5448FF2853D20471B091D39276D7FAB7B0E7366A4A04E91616EB1C3"},
+    {"path":"repair-preview/native-repair-preview-20261231.zip","sha256":"D7BCBD8127A0F4F0F232FC2CA156AC2074F510CABA1A32F8D3D0F443821D5904"}
+  ]
+}
