@@ -1,0 +1,33 @@
+{
+  "asset": "underground-belt",
+  "native_name_zh": "地下传送带",
+  "native_name_en": "Underground belt",
+  "entity": "images/native-batch-07/underground-belt-structure.png",
+  "structure_patch": [
+    "images/native-batch-07/underground-belt-structure-back-patch.png",
+    "images/native-batch-07/underground-belt-structure-front-patch.png"
+  ],
+  "icon": "images/native-batch-07/underground-belt-icon.png",
+  "native_dimensions": {
+    "structure": [
+      768,
+      768
+    ],
+    "back_patch": [
+      768,
+      192
+    ],
+    "front_patch": [
+      768,
+      192
+    ],
+    "icon": [
+      120,
+      64
+    ]
+  },
+  "frame_layout": "4×4 192×192 structure sheet with native y offsets, 4×1 192×192 patch sheets",
+  "alpha_equal_native": true,
+  "method": "native-geometry-preserving material pass",
+  "style": "buried logistics conduit / recessed service hatch"
+}
