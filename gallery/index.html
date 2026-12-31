@@ -11,7 +11,7 @@
 </head>
 <body>
 <header><h1>FORGE WORLD · 帝国混合原生建筑画廊</h1><p>Factorio 原生尺寸约束下的机械教、阿斯塔特、国教与星界军混合换皮方案</p><div class="toolbar"><input id="q" placeholder="搜索本体标识、建筑名称、阵营或设计语言"><select id="version"><option value="all">查看全部方案</option><option value="v0.15">v0.15 当前候选</option><option value="v0.11">v0.11 机械教旧版</option><option value="native-batch-01">原生换皮批次 01</option><option value="options">可替换专门方案</option></select><select id="sort"><option value="kind">按建筑种类</option><option value="score">按盲审分数</option><option value="proto">按本体标识</option><option value="size">按主图尺寸</option></select><button id="nativeToggle" class="chip" type="button">原生中文名目录</button></div><div class="chips" id="chips"></div></header>
-<main><div class="summary"><div class="stat"><b id="count">0</b><span>当前视觉方案</span></div><div class="stat"><b id="nativeCount">104</b><span>Factorio 原生可放置原型</span></div><div class="stat"><b id="coverageCount">0 / 104</b><span>已接图候选 / 原生总数</span></div><div class="stat"><b>主要派系 4 组</b><span>机械教、阿斯塔特、国教、星界军</span></div><div class="stat"><b class="pass">静态待集中验收</b><span>游戏内验收状态</span></div></div><div class="grid" id="grid"></div><div class="empty" id="empty" hidden>没有匹配的建筑方案</div><section id="nativeCatalog" class="native-catalog"><h2>Factorio 2.1.28 原生可放置原型中文名</h2><p style="margin:0 0 10px">这里列出完整原生盘点。已有候选会直接显示缩略图和数量，未出图项目明确标为待原生换皮。</p><table><thead><tr><th>建筑种类</th><th>原生中文名</th><th>English</th><th>本体标识</th><th>候选图</th><th>状态</th></tr></thead><tbody id="nativeCatalogBody"></tbody></table></section></main>
+<main><section class="native-catalog" style="margin:18px 0"><h2>2026.12.31 批次来源与验收状态</h2><p class="native-status">版本 · native-art-batch-02-04 / r1</p><p>来源 · 项目共创工作区批次目录。状态 · 静态盲审通过，Factorio 2.1.28 实机未验收。</p><p><a href="../release-manifest-20261231.json">查看来源、哈希与交接清单 →</a></p></section><div class="summary"><div class="stat"><b id="count">0</b><span>当前视觉方案</span></div><div class="stat"><b id="nativeCount">104</b><span>Factorio 原生可放置原型</span></div><div class="stat"><b id="coverageCount">0 / 104</b><span>已接图候选 / 原生总数</span></div><div class="stat"><b>主要派系 4 组</b><span>机械教、阿斯塔特、国教、星界军</span></div><div class="stat"><b class="pass">静态待集中验收</b><span>游戏内验收状态</span></div></div><div class="grid" id="grid"></div><div class="empty" id="empty" hidden>没有匹配的建筑方案</div><section id="nativeCatalog" class="native-catalog"><h2>Factorio 2.1.28 原生可放置原型中文名</h2><p style="margin:0 0 10px">这里列出完整原生盘点。已有候选会直接显示缩略图和数量，未出图项目明确标为待原生换皮。</p><table><thead><tr><th>建筑种类</th><th>原生中文名</th><th>English</th><th>本体标识</th><th>候选图</th><th>状态</th></tr></thead><tbody id="nativeCatalogBody"></tbody></table></section></main>
 <div class="modal" id="modal"><div class="modalbox"><div class="close" id="close">×</div><div class="detail" id="detail"></div></div></div>
 <script src="native-catalog.js"></script>
 <script>
@@ -66,6 +66,7 @@ function render(){let arr=assets.filter(match);const s=sort.value;if(s==='score'
 q.oninput=()=>{render();renderNativeCatalog()};version.onchange=render;sort.onchange=render;document.querySelector('#close').onclick=()=>document.querySelector('#modal').classList.remove('open');document.querySelector('#modal').onclick=e=>{if(e.target.id==='modal')e.currentTarget.classList.remove('open')};renderChips();render();renderNativeCatalog();
 </script>
 </body></html>
+
 
 
 
