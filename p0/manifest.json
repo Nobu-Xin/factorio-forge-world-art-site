@@ -1,11 +1,11 @@
 {
   "product": "Forge World Unified P0 Console",
-  "version": "0.9.0",
-  "git_commit": "a038b6d",
-  "published_at": "2026-12-30T23:46:11+08:00",
+  "version": "1.0.0",
+  "git_commit": "69919f3",
+  "published_at": "2026-12-31T12:07:15+08:00",
   "pages_url": "https://nobu-xin.github.io/factorio-forge-world-art-site/p0/",
   "oss_url": "https://nobu-s.oss-cn-shenzhen.aliyuncs.com/p0/inbox/unified-p0-release/index.html",
-  "page_sha256": "B8D64035CAFB1E2C5B297FFD61C20FEEF50576AD9B1148F0287D6F57A38D7AB7",
+  "page_sha256": "68189A5EEE05A720DDAA7E1FDB72F820C40A18ECDA778DB18371E7782257BE82",
   "assets": [
     "assets/campaign-loop.svg",
     "assets/system-stack.svg",
@@ -13,7 +13,8 @@
     "assets/stc-discovery.svg",
     "assets/event-risk.svg",
     "assets/faction-relations.svg",
-    "assets/threat-escalation.svg"
+    "assets/threat-escalation.svg",
+    "assets/native-building-lore.svg"
   ],
   "status": "public-preview",
   "credentials_included": false,
@@ -50,7 +51,10 @@
     "批注本地持久化",
     "GitHub Issue 共享批注",
     "共享评论按子页面过滤",
-    "朋友可见批注"
+    "朋友可见批注",
+    "玩法推演压力线",
+    "原生建筑世界观映射",
+    "可读性优化"
   ],
   "manifest_commit": "bf95a3e"
 }
