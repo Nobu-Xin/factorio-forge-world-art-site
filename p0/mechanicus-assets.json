@@ -1,0 +1,18 @@
+{
+  "edition": "P1.2",
+  "title": "机械教认知栈原创概念资产",
+  "note": "所有插图仅供参考理解，最终游戏内资产需要按 Factorio 原型尺寸、阴影和帧布局重新制作。",
+  "assets": [
+    {"id":"cogitator","name":"沉思者","type":"building","file":"assets/mechanicus/cogitator.jpg","status":"concept"},
+    {"id":"cogitator-array","name":"沉思者阵列","type":"building","file":"assets/mechanicus/cogitator-array.jpg","status":"concept"},
+    {"id":"psyker-sanctum","name":"灵能圣所","type":"building","file":"assets/mechanicus/psyker-sanctum.jpg","status":"concept"},
+    {"id":"ai-suppression-node","name":"智能系统抑制节点","type":"building","file":"assets/mechanicus/ai-suppression-node.jpg","status":"concept"},
+    {"id":"servitor-muster-dock","name":"机仆集结港","type":"building","file":"assets/mechanicus/servitor-muster-dock.jpg","status":"concept"},
+    {"id":"blackstone-mine","name":"黑石矿场","type":"resource","file":"assets/mechanicus/blackstone-mine.jpg","status":"concept"},
+    {"id":"sanctioned-psyker","name":"灵能者","type":"personnel","file":"assets/mechanicus/sanctioned-psyker.jpg","status":"concept"},
+    {"id":"servo-skull","name":"伺服颅骨","type":"personnel","file":"assets/mechanicus/servo-skull.jpg","status":"concept"},
+    {"id":"mechanicus-district-hero","name":"机械教认知工业区","type":"hero","file":"assets/mechanicus/mechanicus-district-hero.jpg","status":"concept"}
+  ],
+  "energy_ladder": ["普通燃料", "精炼钷素", "核能或等离子"],
+  "lore_note": "钷素按高能化学燃料处理，蛋白质链归入尸体淀粉和农业生物链。"
+}

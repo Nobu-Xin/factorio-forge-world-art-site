@@ -1,11 +1,11 @@
 {
   "product": "Forge World Unified P0 Console",
-  "version": "1.3.0",
-  "git_commit": "8e64220",
-  "published_at": "2026-12-31T13:56:59+08:00",
+  "version": "1.4.0",
+  "git_commit": "pending",
+  "published_at": "2026-12-31T16:26:26Z",
   "pages_url": "https://nobu-xin.github.io/factorio-forge-world-art-site/p0/",
   "oss_url": "https://nobu-s.oss-cn-shenzhen.aliyuncs.com/p0/inbox/unified-p0-release/index.html",
-  "page_sha256": "9BED25086D3AC4DA1ABE846F6829C65190BA36CA57C06F4D6162C77B96D92947",
+  "page_sha256": "C2520BE5AC88BA2C93BE224C887BDB5DD2299B39C03EBF9D47AA06D72EA08D3A",
   "assets": [
     "assets/campaign-loop.svg",
     "assets/system-stack.svg",
@@ -21,7 +21,17 @@
     "assets/stc-decision-map.svg",
     "assets/generated-forge-shrine.png",
     "assets/generated-munitorum-depot.png",
-    "assets/generated-psychic-radar-port.png"
+    "assets/generated-psychic-radar-port.png",
+    "assets/mechanicus/mechanicus-district-hero.jpg",
+    "assets/mechanicus/cogitator.jpg",
+    "assets/mechanicus/cogitator-array.jpg",
+    "assets/mechanicus/psyker-sanctum.jpg",
+    "assets/mechanicus/ai-suppression-node.jpg",
+    "assets/mechanicus/servitor-muster-dock.jpg",
+    "assets/mechanicus/blackstone-mine.jpg",
+    "assets/mechanicus/sanctioned-psyker.jpg",
+    "assets/mechanicus/servo-skull.jpg",
+    "mechanicus-assets.json"
   ],
   "status": "public-preview",
   "credentials_included": false,
@@ -75,7 +85,15 @@
     "图形生成建筑参考",
     "铸造圣所概念图",
     "军需站概念图",
-    "灵能测距塔概念图"
+    "灵能测距塔概念图",
+    "P1.2机械教认知栈概念资产",
+    "原创建筑概念图",
+    "黑石矿场概念图",
+    "灵能者概念图",
+    "机仆集结港概念图",
+    "伺服颅骨概念图",
+    "帝国钷素燃料链",
+    "能源分层说明"
   ],
-  "manifest_commit": "da4aded"
+  "manifest_commit": "pending"
 }
