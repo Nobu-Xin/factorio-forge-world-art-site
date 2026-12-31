@@ -45,10 +45,10 @@
     "bucket": "nobu-s",
     "region": "cn-shenzhen",
     "object_prefix": "p0/inbox/art-progress-release/2026.12.31-r1/",
-    "uploaded_files": 737,
-    "uploaded_bytes": 161353452,
+    "uploaded_files": 751,
+    "uploaded_bytes": 168923307,
     "acl": "继承 Bucket",
     "upload_status": "uploaded",
-    "verification": "ossutil 递归上传成功。RAM 账号按最小权限策略不能列出 Bucket 根目录，已用已知清单对象完成写入校验。"
+    "verification": "ossutil 递归上传成功，控制台路径可见 index.html、release-manifest-20261231.json 与 batch-06 目录。RAM 账号不能列出 Bucket 根目录，符合 inbox 最小权限边界。"
   }
 }
