@@ -1,7 +1,7 @@
 {
   "product": "Forge World Unified P0 Console",
   "version": "1.5.0",
-  "git_commit": "pending",
+  "git_commit": "0beed1f",
   "published_at": "2026-12-31T16:42:47Z",
   "pages_url": "https://nobu-xin.github.io/factorio-forge-world-art-site/p0/",
   "oss_url": "https://nobu-s.oss-cn-shenzhen.aliyuncs.com/p0/inbox/unified-p0-release/index.html",
@@ -104,5 +104,5 @@
     "虫族生物质反循环",
     "帝国机构关系网"
   ],
-  "manifest_commit": "pending"
-}\n
+  "manifest_commit": "0beed1f"
+}
