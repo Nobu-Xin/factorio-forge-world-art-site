@@ -1,11 +1,11 @@
 {
   "product": "Forge World Unified P0 Console",
-  "version": "1.1.0",
-  "git_commit": "06e03e1",
-  "published_at": "2026-12-31T12:41:47+08:00",
+  "version": "1.2.0",
+  "git_commit": "d142a26",
+  "published_at": "2026-12-31T13:11:27+08:00",
   "pages_url": "https://nobu-xin.github.io/factorio-forge-world-art-site/p0/",
   "oss_url": "https://nobu-s.oss-cn-shenzhen.aliyuncs.com/p0/inbox/unified-p0-release/index.html",
-  "page_sha256": "6BD9B368B68626AF5EB514EB9CB6CFFBE8A0BD16F00EE54099B27F0EC3A9D256",
+  "page_sha256": "E8CACE1F4740D595DE700C60351D674384CA91F7BCC9C564BDC6A7084B0AFEF2",
   "assets": [
     "assets/campaign-loop.svg",
     "assets/system-stack.svg",
@@ -14,7 +14,11 @@
     "assets/event-risk.svg",
     "assets/faction-relations.svg",
     "assets/threat-escalation.svg",
-    "assets/native-building-lore.svg"
+    "assets/native-building-lore.svg",
+    "assets/supply-chain-precision.svg",
+    "assets/threat-escalation-detailed.svg",
+    "assets/native-building-layers.svg",
+    "assets/stc-decision-map.svg"
   ],
   "status": "public-preview",
   "credentials_included": false,
@@ -57,7 +61,13 @@
     "可读性优化",
     "战锤40K视觉重构",
     "黑铁旧黄铜界面主题",
-    "页面可读性优化"
+    "页面可读性优化",
+    "精确玩法图册",
+    "补给公式图",
+    "威胁里程碑图",
+    "建筑四层契约图",
+    "STC决策地图",
+    "P1参数契约"
   ],
   "manifest_commit": "8d8e841"
 }
