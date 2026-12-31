@@ -1,11 +1,11 @@
 {
   "product": "Forge World Unified P0 Console",
-  "version": "1.2.1",
-  "git_commit": "5afdd1d",
-  "published_at": "2026-12-31T13:31:58+08:00",
+  "version": "1.3.0",
+  "git_commit": "8e64220",
+  "published_at": "2026-12-31T13:56:59+08:00",
   "pages_url": "https://nobu-xin.github.io/factorio-forge-world-art-site/p0/",
   "oss_url": "https://nobu-s.oss-cn-shenzhen.aliyuncs.com/p0/inbox/unified-p0-release/index.html",
-  "page_sha256": "2F85B70A616ED6CA384C95EF030B8A02A1CEE7E009EFDC241D668AF2EA97954E",
+  "page_sha256": "9BED25086D3AC4DA1ABE846F6829C65190BA36CA57C06F4D6162C77B96D92947",
   "assets": [
     "assets/campaign-loop.svg",
     "assets/system-stack.svg",
@@ -18,7 +18,10 @@
     "assets/supply-chain-precision.svg",
     "assets/threat-escalation-detailed.svg",
     "assets/native-building-layers.svg",
-    "assets/stc-decision-map.svg"
+    "assets/stc-decision-map.svg",
+    "assets/generated-forge-shrine.png",
+    "assets/generated-munitorum-depot.png",
+    "assets/generated-psychic-radar-port.png"
   ],
   "status": "public-preview",
   "credentials_included": false,
@@ -68,7 +71,11 @@
     "建筑四层契约图",
     "STC决策地图",
     "P1参数契约",
-    "首页视觉图册快速预览"
+    "首页视觉图册快速预览",
+    "图形生成建筑参考",
+    "铸造圣所概念图",
+    "军需站概念图",
+    "灵能测距塔概念图"
   ],
   "manifest_commit": "f1abecb"
 }
