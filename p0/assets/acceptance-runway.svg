@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 520">
+<defs><linearGradient id="bg" x1="0" x2="1"><stop stop-color="#111a1a"/><stop offset="1" stop-color="#211a18"/></linearGradient><marker id="arr" markerWidth="12" markerHeight="12" refX="9" refY="6" orient="auto"><path d="M0 0 12 6 0 12Z" fill="#b98a4e"/></marker></defs>
+<rect width="1200" height="520" rx="18" fill="url(#bg)"/>
+<g font-family="Microsoft YaHei,Segoe UI,sans-serif">
+<path d="M90 370 H1110" stroke="#483b2a" stroke-width="3"/><path d="M170 370V275M350 370V235M530 370V195M710 370V155M890 370V115M1070 370V75" stroke="#6d5635" stroke-width="3"/>
+<g text-anchor="middle">
+<g><circle cx="170" cy="370" r="36" fill="#1d2b35" stroke="#7bb4cf" stroke-width="3"/><text x="170" y="376" fill="#d2edff" font-size="16">T0</text><text x="170" y="420" fill="#c8c1b0" font-size="15">隔离基线</text><text x="170" y="445" fill="#948d7c" font-size="12">版本 / 存档</text></g>
+<g><circle cx="350" cy="370" r="36" fill="#1a2b2b" stroke="#79b49d" stroke-width="3"/><text x="350" y="376" fill="#d9eee3" font-size="16">T1</text><text x="350" y="420" fill="#c8c1b0" font-size="15">造兵闭环</text><text x="350" y="445" fill="#948d7c" font-size="12">生产 / 部署</text></g>
+<g><circle cx="530" cy="370" r="36" fill="#2b2017" stroke="#d1a05a" stroke-width="3"/><text x="530" y="376" fill="#ffe0a3" font-size="16">T2</text><text x="530" y="420" fill="#c8c1b0" font-size="15">指挥放行</text><text x="530" y="445" fill="#948d7c" font-size="12">GUI / 状态</text></g>
+<g><circle cx="710" cy="370" r="36" fill="#301d1d" stroke="#c96b58" stroke-width="3"/><text x="710" y="376" fill="#ffd1c0" font-size="16">T3</text><text x="710" y="420" fill="#c8c1b0" font-size="15">补给维护</text><text x="710" y="445" fill="#948d7c" font-size="12">尸体淀粉</text></g>
+<g><circle cx="890" cy="370" r="36" fill="#262c20" stroke="#a9c66c" stroke-width="3"/><text x="890" y="376" fill="#e5f1bf" font-size="16">T4</text><text x="890" y="420" fill="#c8c1b0" font-size="15">攻巢战役</text><text x="890" y="445" fill="#948d7c" font-size="12">波次 / 目标</text></g>
+<g><circle cx="1070" cy="370" r="36" fill="#2b2027" stroke="#c688b1" stroke-width="3"/><text x="1070" y="376" fill="#f4d6ed" font-size="16">T5</text><text x="1070" y="420" fill="#c8c1b0" font-size="15">原生换皮</text><text x="1070" y="445" fill="#948d7c" font-size="12">建筑 / 单位</text></g>
+</g>
+<g fill="none" stroke="#b98a4e" stroke-width="4" marker-end="url(#arr)"><path d="M205 350 315 300"/><path d="M385 340 495 300"/><path d="M565 330 675 290"/><path d="M745 320 855 280"/><path d="M925 310 1035 270"/></g>
+</g>
+<text x="600" y="48" text-anchor="middle" fill="#e4c27d" font-family="Microsoft YaHei,Segoe UI,sans-serif" font-size="25" letter-spacing="2">验收跑道 · 每个阶段都有放行证据</text>
+<text x="600" y="485" text-anchor="middle" fill="#9b917d" font-family="Microsoft YaHei,Segoe UI,sans-serif" font-size="15">示意图 · 仅供参考理解 · 未通过当前阶段，就不把下一层系统当成已完成</text>
+</svg>

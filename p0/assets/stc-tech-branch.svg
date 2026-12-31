@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 560">
+<defs><linearGradient id="bg" x1="0" x2="1"><stop stop-color="#10191a"/><stop offset="1" stop-color="#1e1917"/></linearGradient><marker id="arr" markerWidth="12" markerHeight="12" refX="9" refY="6" orient="auto"><path d="M0 0 12 6 0 12Z" fill="#c08b4e"/></marker></defs>
+<rect width="1200" height="560" rx="18" fill="url(#bg)"/>
+<g font-family="Microsoft YaHei,Segoe UI,sans-serif">
+<rect x="70" y="245" width="185" height="70" rx="8" fill="#1a2b2b" stroke="#79b49d" stroke-width="3"/><text x="162" y="275" text-anchor="middle" fill="#d9eee3" font-size="20">基础生产</text><text x="162" y="301" text-anchor="middle" fill="#a5c7b5" font-size="14">电路 / 钢材 / 弹药</text>
+<rect x="330" y="110" width="220" height="70" rx="8" fill="#2b2017" stroke="#d1a05a" stroke-width="3"/><text x="440" y="140" text-anchor="middle" fill="#ffe0a3" font-size="20">STC 残片</text><text x="440" y="166" text-anchor="middle" fill="#d7b777" font-size="14">勘测与护送任务</text>
+<rect x="330" y="245" width="220" height="70" rx="8" fill="#301d1d" stroke="#c96b58" stroke-width="3"/><text x="440" y="275" text-anchor="middle" fill="#ffd1c0" font-size="20">研究圣所</text><text x="440" y="301" text-anchor="middle" fill="#da917a" font-size="14">研究包 + 模板解锁</text>
+<rect x="330" y="380" width="220" height="70" rx="8" fill="#1d2b35" stroke="#7bb4cf" stroke-width="3"/><text x="440" y="410" text-anchor="middle" fill="#d2edff" font-size="20">威胁档案</text><text x="440" y="436" text-anchor="middle" fill="#99c9df" font-size="14">鸡贼 → 触须舰队</text>
+<rect x="660" y="175" width="220" height="70" rx="8" fill="#262c20" stroke="#a9c66c" stroke-width="3"/><text x="770" y="205" text-anchor="middle" fill="#e5f1bf" font-size="20">原生建筑升级</text><text x="770" y="231" text-anchor="middle" fill="#b6d182" font-size="14">能源 / 物流 / 防御</text>
+<rect x="660" y="340" width="220" height="70" rx="8" fill="#2b2027" stroke="#c688b1" stroke-width="3"/><text x="770" y="370" text-anchor="middle" fill="#f4d6ed" font-size="20">远征能力</text><text x="770" y="396" text-anchor="middle" fill="#d5a6c7" font-size="14">维护费 + 补给 + 什一税</text>
+<rect x="970" y="255" width="160" height="70" rx="8" fill="#30251a" stroke="#e2a857" stroke-width="3"/><text x="1050" y="285" text-anchor="middle" fill="#ffe0a1" font-size="20">下一阶段</text><text x="1050" y="311" text-anchor="middle" fill="#d9b874" font-size="14">攻巢 / 守城</text>
+</g>
+<g fill="none" stroke="#c08b4e" stroke-width="4" marker-end="url(#arr)"><path d="M255 280h65"/><path d="M440 180v55"/><path d="M440 315v60"/><path d="M550 280h100"/><path d="M550 415h100"/><path d="M880 210l90 65"/><path d="M880 375l90-65"/></g>
+<text x="600" y="48" text-anchor="middle" fill="#e4c27d" font-size="25" letter-spacing="2">STC 科技树 · 先找到模板，再让工厂升级</text>
+<text x="600" y="520" text-anchor="middle" fill="#9b917d" font-size="15">示意图 · 仅供参考理解 · 每个分支都绑定可验证的任务物品或 Factorio 原生系统</text>
+</svg>

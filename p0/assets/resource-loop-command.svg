@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 620">
+<defs><linearGradient id="bg" x1="0" x2="1"><stop stop-color="#111b1b"/><stop offset="1" stop-color="#211917"/></linearGradient><filter id="glow"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
+<rect width="1200" height="620" rx="18" fill="url(#bg)"/><path d="M180 312 C265 95 480 80 600 170 S935 140 1020 312 S920 535 720 464 S360 530 180 312Z" fill="none" stroke="#5a432b" stroke-width="3" stroke-dasharray="10 12"/>
+<g font-family="Microsoft YaHei,Segoe UI,sans-serif" text-anchor="middle">
+<g><circle cx="180" cy="312" r="75" fill="#172d2b" stroke="#79b49d" stroke-width="3"/><text x="180" y="300" fill="#dbe8da" font-size="23">能源</text><text x="180" y="330" fill="#9ccbb7" font-size="15">反应堆 / 电网</text></g>
+<g><circle cx="390" cy="130" r="75" fill="#2a2017" stroke="#d0a55d" stroke-width="3"/><text x="390" y="118" fill="#f0d18c" font-size="23">原料</text><text x="390" y="148" fill="#d0b67c" font-size="15">矿石 / 合金</text></g>
+<g><circle cx="600" cy="170" r="75" fill="#301c1b" stroke="#c96b58" stroke-width="3"/><text x="600" y="158" fill="#f0c3ae" font-size="23">军需</text><text x="600" y="188" fill="#d98970" font-size="15">尸体淀粉 / 弹药</text></g>
+<g><circle cx="835" cy="135" r="75" fill="#252036" stroke="#a492d2" stroke-width="3"/><text x="835" y="123" fill="#ded2ff" font-size="23">部队</text><text x="835" y="153" fill="#b6a9df" font-size="15">集结 / 维护</text></g>
+<g><circle cx="1020" cy="312" r="75" fill="#30251a" stroke="#e2a857" stroke-width="3"/><text x="1020" y="300" fill="#ffe0a1" font-size="23">前线</text><text x="1020" y="330" fill="#d9b874" font-size="15">攻巢 / 防守</text></g>
+<g><circle cx="835" cy="470" r="75" fill="#1d2b35" stroke="#7bb4cf" stroke-width="3"/><text x="835" y="458" fill="#d2edff" font-size="23">情报</text><text x="835" y="488" fill="#95c8de" font-size="15">雷达 / 侦察</text></g>
+<g><circle cx="600" cy="450" r="75" fill="#262c20" stroke="#a9c66c" stroke-width="3"/><text x="600" y="438" fill="#e5f1bf" font-size="23">科技</text><text x="600" y="468" fill="#b6d182" font-size="15">STC / 研究</text></g>
+<g><circle cx="365" cy="470" r="75" fill="#281d27" stroke="#c688b1" stroke-width="3"/><text x="365" y="458" fill="#f4d6ed" font-size="23">交接</text><text x="365" y="488" fill="#d5a6c7" font-size="15">存档 / 证据</text></g>
+</g>
+<g fill="none" stroke="#ba7a3f" stroke-width="4" marker-end="url(#arr)"><path d="M240 275 322 165"/><path d="M462 140 526 164"/><path d="M675 156 760 138"/><path d="M898 164 955 255"/><path d="M977 370 895 430"/><path d="M760 458 674 450"/><path d="M526 456 440 470"/><path d="M304 440 220 370"/></g>
+<defs><marker id="arr" markerWidth="12" markerHeight="12" refX="9" refY="6" orient="auto"><path d="M0 0 12 6 0 12Z" fill="#ba7a3f"/></marker></defs>
+<text x="600" y="48" text-anchor="middle" fill="#e4c27d" font-family="Microsoft YaHei,Segoe UI,sans-serif" font-size="25" letter-spacing="2">帝国前线资源循环 · 每条线都回到工厂</text>
+<text x="600" y="590" text-anchor="middle" fill="#9b917d" font-family="Microsoft YaHei,Segoe UI,sans-serif" font-size="15">示意图 · 仅供参考理解 · 资源、部队、情报和交接共同组成统一 P0 闭环</text>
+</svg>
