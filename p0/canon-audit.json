@@ -1,0 +1,30 @@
+{
+  "edition": "P1.3",
+  "title": "战锤 40K 正典核验档案",
+  "verified_at": "2026-12-31",
+  "scope": "Adeptus Mechanicus / STC / Servitor / Psyker / Blackstone / Genestealer Cults / Tyranids / Imperial Tithe",
+  "legend": {
+    "canon": "官方公开资料直接支持",
+    "inference": "与官方设定一致的项目推演",
+    "extension": "本项目为 Factorio 玩法新增的游戏化扩展"
+  },
+  "entries": [
+    {"topic":"机械教与铸造世界","canon":"机械教维护、制造和保存人类技术，并把铸造世界建成工业复合体。","project":"铸造圣所、军需、维修和防御共享一套生产底盘。","classification":"canon","source":"https://www.warhammer-community.com/en-gb/articles/HUNPAc0m/starting-an-adeptus-mechanicus-army-in-warhammer-40000-everything-you-need-to-know-from-painting-to-lore/"},
+    {"topic":"STC","canon":"STC 是远古标准模板构造技术，哪怕很小的线索也值得机械教争夺。","project":"碎片通过发现、护送、解码和试制进入科技链。","classification":"canon+extension","source":"https://www.warhammer-community.com/en-gb/articles/zTG2gZUQ/5-of-the-galaxys-most-efficient-tech-priests-and-a-weird-monkey/"},
+    {"topic":"机仆","canon":"Servitor 是广泛存在的无心智改造人，承担重型技术劳动与战斗任务。","project":"机仆集结港提供工业劳务和可消耗支援单位。","classification":"canon+extension","source":"https://assets.warhammer-community.com/eng_11-06_warhammer40000_faction_pack_adeptus_mechanicus-4dczibqdew-ebqqmotlpe.pdf#page=16"},
+    {"topic":"伺服颅骨","canon":"伺服颅骨是可编程的小型漂浮机仆，可辅助多种任务。","project":"侦察、递送、维修、标记和轻型物流支援。","classification":"canon+extension","source":"https://assets.warhammer-community.com/eng_17-12_inquisitorial_agents_online_rules-wesku2hgog-vuhhp5hqur.pdf#page=13"},
+    {"topic":"灵能者","canon":"受训的 Sanctioned Psykers 需要监管，Warp 失控会形成严重风险。","project":"预警与远程感知换取灵能事故和稳定性压力。","classification":"canon+extension","source":"https://www.warhammer-community.com/en-gb/articles/vhx2d2jj/squeeze-more-than-a-confession-out-of-em-with-the-palanite-enforcer-haunts/"},
+    {"topic":"黑石 / Noctilith","canon":"黑石稀有，能够安抚或增强 Warp。","project":"加入极性、纯度和污染状态，不作为万能矿物。","classification":"canon+extension","source":"https://www.warhammer-community.com/en-gb/articles/uj9ZrAAM/step-inside-a-necron-tomb-world-with-art-and-lore-from-kill-team-pariah-nexus/"},
+    {"topic":"钷素","canon":"钷素用于帝国装甲和重型机械的燃料。官方公开资料没有统一能效数值。","project":"普通燃料 → 精炼钷素 → 核能或等离子，MJ 数值属于 Mod 平衡。","classification":"canon+extension","source":"https://assets.warhammer-community.com/eng_11-06_warhammer40000_faction_pack_astra_militarum-etf9ihpodv-mbqdsa1bfv.pdf#page=5"},
+    {"topic":"帝国什一税","canon":"帝国向世界和组织征收兵员、弹药等不同形式的长期供给，机构之间存在冲突。","project":"什一税转为军令信用或交付压力，默认不抽走基础生产。","classification":"canon+extension","source":"https://www.warhammer-community.com/en-gb/articles/TBbxxG5O/the-tithes-episode-2-custodes-dont-ask-twice/"},
+    {"topic":"鸡贼教派","canon":"教派长期潜伏，等待 Day of Ascension，并以集体力量引导虫族到来。","project":"潜伏、破坏、假请求、公开起义、灵能信标和虫族终局。","classification":"canon+extension","source":"https://www.warhammer-community.com/en-gb/articles/WdP1REPb/starting-a-genestealer-cult-army-in-warhammer-40000-everything-you-need-to-know-from-painting-to-lore/"},
+    {"topic":"虫族","canon":"Hive Mind 通过 Synapse 统御生物体，Shadow in the Warp 会压制通信并造成精神压力。","project":"前锋突袭、信标升级、持续吞噬和生物质反循环。","classification":"canon+extension","source":"https://assets.warhammer-community.com/files/all/gw4ph0be71hnhoff.pdf#page=3"}
+  ],
+  "guardrails": [
+    "钷素是 promethium 燃料，不是尸体淀粉或蛋白质的同义词。",
+    "沉思者属于认知设备，除非触发 Abominable Intelligence 事件，不写成独立人格 AI。",
+    "黑石对应 noctilith，拥有 Warp 极性，不当作普通黑色矿石。",
+    "STC 碎片是失落技术线索，不是无限复制的万能蓝图。",
+    "所有原创铸造世界名称、建筑名称、任务角色和配方数值标记为项目扩展。"
+  ]
+}

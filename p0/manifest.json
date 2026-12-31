@@ -1,11 +1,11 @@
 {
   "product": "Forge World Unified P0 Console",
-  "version": "1.4.0",
-  "git_commit": "4877156",
-  "published_at": "2026-12-31T16:26:26Z",
+  "version": "1.5.0",
+  "git_commit": "pending",
+  "published_at": "2026-12-31T16:42:47Z",
   "pages_url": "https://nobu-xin.github.io/factorio-forge-world-art-site/p0/",
   "oss_url": "https://nobu-s.oss-cn-shenzhen.aliyuncs.com/p0/inbox/unified-p0-release/index.html",
-  "page_sha256": "C2520BE5AC88BA2C93BE224C887BDB5DD2299B39C03EBF9D47AA06D72EA08D3A",
+  "page_sha256": "429C505444CA3310F56EA697AD6A8E47B354B330295AD733EE651BC79E4DDB6F",
   "assets": [
     "assets/campaign-loop.svg",
     "assets/system-stack.svg",
@@ -31,7 +31,8 @@
     "assets/mechanicus/blackstone-mine.jpg",
     "assets/mechanicus/sanctioned-psyker.jpg",
     "assets/mechanicus/servo-skull.jpg",
-    "mechanicus-assets.json"
+    "mechanicus-assets.json",
+    "canon-audit.json"
   ],
   "status": "public-preview",
   "credentials_included": false,
@@ -93,7 +94,15 @@
     "机仆集结港概念图",
     "伺服颅骨概念图",
     "帝国钷素燃料链",
-    "能源分层说明"
+    "能源分层说明",
+    "P1.3 正典核验档案",
+    "官方资料索引",
+    "正典事实与游戏化扩展分层",
+    "机械教社会阶层",
+    "灵能与黑石双极性",
+    "鸡贼社会渗透事件",
+    "虫族生物质反循环",
+    "帝国机构关系网"
   ],
-  "manifest_commit": "4877156"
-}
+  "manifest_commit": "pending"
+}\n
