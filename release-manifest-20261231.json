@@ -1,17 +1,54 @@
 {
-  "release": "native-art-batch-02-04",
+  "release": "native-art-batch-02-06",
   "version": "2026.12.31-r1",
   "source": "项目共创工作区的 art-prototype 与 art-site-public 批次目录",
   "source_account": "未提供远程上传账号元数据",
-  "scope": ["native-batch-02", "native-batch-03", "native-batch-04", "native-repair-preview-20261231"],
+  "scope": [
+    "native-batch-02",
+    "native-batch-03",
+    "native-batch-04",
+    "native-batch-05",
+    "native-batch-06",
+    "native-repair-preview-20261231"
+  ],
   "static_review": "通过各批次独立盲审与结构检查",
   "runtime_verification": "未验收",
   "runtime_note": "尚未在合法 Factorio 2.1.28 图形环境完成放置、缩放、接口、阴影和读档验收",
   "redistribution_note": "不包含未获许可的战锤原始素材、字体或拆包资源",
   "artifacts": [
-    {"path":"batch-02/fw-native-preview-batch-02-four-assets_0.1.0.zip","sha256":"5CB28589597569E17FCF6140EE728B190654D1500DD4B36526FF0132D0D7D1D1"},
-    {"path":"batch-03/fw-native-preview-batch-03-switch-beacon_0.1.0.zip","sha256":"F693738CE02DA33AFF0F8444534920A1EEECE6A4327189F7478404DEA8F4F7AD"},
-    {"path":"batch-04/fw-native-preview-batch-04-train-stop-offshore-pump_0.1.0.zip","sha256":"630C94F0C5448FF2853D20471B091D39276D7FAB7B0E7366A4A04E91616EB1C3"},
-    {"path":"repair-preview/native-repair-preview-20261231.zip","sha256":"D7BCBD8127A0F4F0F232FC2CA156AC2074F510CABA1A32F8D3D0F443821D5904"}
-  ]
+    {
+      "path": "batch-02/fw-native-preview-batch-02-four-assets_0.1.0.zip",
+      "sha256": "5CB28589597569E17FCF6140EE728B190654D1500DD4B36526FF0132D0D7D1D1"
+    },
+    {
+      "path": "batch-03/fw-native-preview-batch-03-switch-beacon_0.1.0.zip",
+      "sha256": "F693738CE02DA33AFF0F8444534920A1EEECE6A4327189F7478404DEA8F4F7AD"
+    },
+    {
+      "path": "batch-04/fw-native-preview-batch-04-train-stop-offshore-pump_0.1.0.zip",
+      "sha256": "630C94F0C5448FF2853D20471B091D39276D7FAB7B0E7366A4A04E91616EB1C3"
+    },
+    {
+      "path": "batch-05/fw-native-preview-batch-05-transport-belt_0.1.0.zip",
+      "sha256": "EAF9C502F2A94A9DAFD7EC3B576469B15FFDA27052205F2E9F0B8DE3724C0453"
+    },
+    {
+      "path": "batch-06/fw-native-preview-batch-06-splitter_0.1.0.zip",
+      "sha256": "E271558CEC8160FD4658A8F7D013A8DE5B21ABAD8E01857BF68B8D24A7F7572B"
+    },
+    {
+      "path": "repair-preview/native-repair-preview-20261231.zip",
+      "sha256": "C35E73A5FD0F0A9A823D9A067A99BC9E78B869DCAEF4AAF0D90DE58D68D1BE2B"
+    }
+  ],
+  "oss": {
+    "bucket": "nobu-s",
+    "region": "cn-shenzhen",
+    "object_prefix": "p0/inbox/art-progress-release/2026.12.31-r1/",
+    "uploaded_files": 737,
+    "uploaded_bytes": 161353452,
+    "acl": "继承 Bucket",
+    "upload_status": "uploaded",
+    "verification": "ossutil 递归上传成功。RAM 账号按最小权限策略不能列出 Bucket 根目录，已用已知清单对象完成写入校验。"
+  }
 }

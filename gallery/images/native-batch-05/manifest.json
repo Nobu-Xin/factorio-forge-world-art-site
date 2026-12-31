@@ -1,0 +1,25 @@
+{
+  "asset": "transport-belt",
+  "entity": "images/native-batch-05/transport-belt.png",
+  "icon": "images/native-batch-05/transport-belt-icon.png",
+  "native": "images/native-base/transport-belt.png",
+  "shadow": "native contract: belt animation set and connector frame sprites remain native",
+  "size": [
+    2048,
+    2560
+  ],
+  "icon_size": [
+    120,
+    64
+  ],
+  "alpha_bbox": [
+    27,
+    37,
+    2023,
+    2541
+  ],
+  "frame_grid": "16 columns × 20 rows, 128×128 cells",
+  "method": "native-geometry-preserving material pass",
+  "alpha_equal_native": true,
+  "frames": "320 native cells retained in place"
+}

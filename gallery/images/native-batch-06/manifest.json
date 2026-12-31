@@ -1,0 +1,18 @@
+{
+  "asset":"splitter",
+  "native_name_zh":"基础分流器",
+  "native_name_en":"Splitter",
+  "entity":"images/native-batch-06/splitter-north.png",
+  "directions":["north","east","south","west"],
+  "structure_patch":true,
+  "frame_count":32,
+  "line_length":8,
+  "native_dimensions":{
+    "north":[1280,280],"east":[720,336],"south":[1312,256],"west":[720,344],
+    "east_top_patch":[720,416],"west_top_patch":[720,384],"icon":[120,64]
+  },
+  "alpha_equal_native":true,
+  "method":"native-geometry-preserving material pass",
+  "shadow":"native shadow pixels and structure contract retained",
+  "interfaces":"native circuit connector and splitter structure fields retained"
+}
