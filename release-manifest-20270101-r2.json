@@ -1,0 +1,89 @@
+{
+  "release": "native-art-batch-02-12",
+  "version": "2027.01.01-r2",
+  "source": "项目共创工作区的 art-prototype 与 art-site-public 批次目录",
+  "source_account": "未提供远程上传账号元数据",
+  "scope": [
+    "native-batch-02",
+    "native-batch-03",
+    "native-batch-04",
+    "native-batch-05",
+    "native-batch-06",
+    "native-batch-07",
+    "native-batch-08",
+    "native-batch-09",
+    "native-batch-10",
+    "native-batch-11",
+    "native-batch-12",
+    "native-repair-preview-20261231"
+  ],
+  "static_review": "通过各批次独立盲审与结构检查",
+  "runtime_verification": "未验收",
+  "runtime_note": "尚未在合法 Factorio 2.1.28 图形环境完成放置、缩放、接口、阴影和读档验收",
+  "redistribution_note": "不包含未获许可的战锤原始素材、字体或拆包资源",
+  "artifacts": [
+    {
+      "path": "batch-02/fw-native-preview-batch-02-four-assets_0.1.0.zip",
+      "sha256": "5CB28589597569E17FCF6140EE728B190654D1500DD4B36526FF0132D0D7D1D1"
+    },
+    {
+      "path": "batch-03/fw-native-preview-batch-03-switch-beacon_0.1.0.zip",
+      "sha256": "F693738CE02DA33AFF0F8444534920A1EEECE6A4327189F7478404DEA8F4F7AD"
+    },
+    {
+      "path": "batch-04/fw-native-preview-batch-04-train-stop-offshore-pump_0.1.0.zip",
+      "sha256": "630C94F0C5448FF2853D20471B091D39276D7FAB7B0E7366A4A04E91616EB1C3"
+    },
+    {
+      "path": "batch-05/fw-native-preview-batch-05-transport-belt_0.1.0.zip",
+      "sha256": "EAF9C502F2A94A9DAFD7EC3B576469B15FFDA27052205F2E9F0B8DE3724C0453"
+    },
+    {
+      "path": "batch-06/fw-native-preview-batch-06-splitter_0.1.0.zip",
+      "sha256": "E271558CEC8160FD4658A8F7D013A8DE5B21ABAD8E01857BF68B8D24A7F7572B"
+    },
+    {
+      "path": "batch-07/fw-native-preview-batch-07-underground-belt_0.1.0.zip",
+      "sha256": "C2CA61684F06365D181D9343C688FFF3184801B5CC655D3E57A517673D79F827"
+    },
+    {
+      "path": "batch-08/fw-native-preview-batch-08-small-electric-pole_0.1.0.zip",
+      "sha256": "AA1BE1FA18C8CA9FBFD289BD24DE366A83996DE825E09B18B59527DAE825FC17"
+    },
+    {
+      "path": "batch-09/fw-native-preview-batch-09-medium-electric-pole_0.1.0.zip",
+      "sha256": "0E027D5E0B87ABE398BAE8676E76E021310AD5F1C3F19F8286F63E8A5919DDCB"
+    },
+    {
+      "path": "batch-10/fw-native-preview-batch-10-big-electric-pole_0.1.0.zip",
+      "sha256": "BD631BEB7FCAA32F1BAA50039F7391A1EC144AB22A43DF882B71D0A658C67B82"
+    },
+    {
+      "path": "batch-11/fw-native-preview-batch-11-substation_0.1.0.zip",
+      "sha256": "75E1310B26861AD8358AAD86F1281C978FB7339E6E640FB21E8397D8B2027AE4"
+    },
+    {
+      "path": "batch-12/fw-native-preview-batch-12-accumulator_0.1.0.zip",
+      "sha256": "926D3DECDA6FF24297F0D53DBE1D57CBC6586DAC5D4BD3C032D96856AF41B511"
+    },
+    {
+      "path": "repair-preview/native-repair-preview-20261231.zip",
+      "sha256": "4FF27EEB495554927053361EF802F6E06848A1F23D3E60C80D4A1AB32B990F71"
+    }
+  ],
+  "oss": {
+    "bucket": "nobu-s",
+    "region": "cn-shenzhen",
+    "object_prefix": "p0/inbox/art-progress-release/2027.01.01-r2/",
+    "uploaded_files": 751,
+    "uploaded_bytes": 168923307,
+    "acl": "继承 Bucket",
+    "upload_status": "pending_resync",
+    "verification": "等待本次版本上传后复核 HTTP 入口与清单"
+  },
+  "source_thread": {
+    "title": "铸造世界｜美术风格与原生美术替换研究",
+    "thread_id": "01a2c21e-12bb-7331-9625-61495e0cf573",
+    "role": "主创美术研究线程，不是朋友上传"
+  }
+}
