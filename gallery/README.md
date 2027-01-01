@@ -45,3 +45,11 @@
 - 版本清单：[reference-redraw-20270101-v3/manifest.json](reference-redraw-20270101-v3/manifest.json)
 - 规则：以 Factorio 原生贴图为唯一几何来源，锁定原生角度、轮廓、帧表、阴影和占地，只在原生像素范围内重绘机械教红黑铜材质。
 - 结果：六类资产的 alpha IoU 与 bbox IoU 均为 1.0，状态为原生角度锁定、静态待验收。v2 保留为对照页，不作为默认方案。
+
+## 第四轮材质精修 v4
+
+- 交互页面：[reference-redraw-20270101-v4.html](reference-redraw-20270101-v4.html)
+- 版本清单：[reference-redraw-20270101-v4/manifest.json](reference-redraw-20270101-v4/manifest.json)
+- 优先精修：钢炉、电力机械臂、输送带、地下管道。
+- 材质规则：保持原生角度、透明区、帧表、阴影和占地，扩展暖灰金属中间调，降低纯黑压暗和纯黄铜占比，保留火星红与功能性黄铜识别件。
+- 状态：静态材质精修完成，Factorio 运行时验收 pending。
