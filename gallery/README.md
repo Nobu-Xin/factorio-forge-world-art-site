@@ -38,3 +38,10 @@
 - 版本清单：[reference-redraw-20270101-v2/manifest.json](reference-redraw-20270101-v2/manifest.json)
 - 重点：候选首帧、原生首帧、锚点叠加、透明像素框、对齐后占地框。
 - 结论：六类资产静态占地对齐通过，运行时阴影层顺序和连接状态待 Factorio 验收。
+
+## 第三轮原生角度与风格重置 v3
+
+- 交互页面：[reference-redraw-20270101-v3.html](reference-redraw-20270101-v3.html)
+- 版本清单：[reference-redraw-20270101-v3/manifest.json](reference-redraw-20270101-v3/manifest.json)
+- 规则：以 Factorio 原生贴图为唯一几何来源，锁定原生角度、轮廓、帧表、阴影和占地，只在原生像素范围内重绘机械教红黑铜材质。
+- 结果：六类资产的 alpha IoU 与 bbox IoU 均为 1.0，状态为原生角度锁定、静态待验收。v2 保留为对照页，不作为默认方案。
