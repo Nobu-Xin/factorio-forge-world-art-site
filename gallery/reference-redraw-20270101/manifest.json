@@ -1,0 +1,293 @@
+{
+  "title": "第一轮批准资产 · 阴影约束参考重绘",
+  "version": "2027.01.01-reference-redraw-v1",
+  "generated_utc": "2027-01-01T13:18:00Z",
+  "scope": "steel furnace, electric inserter, transport belt, splitter, underground belt, pipe to ground",
+  "rule": "原生画布、帧表、占地、接口和图层契约优先，候选主体只在不破坏契约的范围内参考重绘。",
+  "runtime_acceptance": "pending",
+  "assets": [
+    {
+      "id": "steel-furnace",
+      "name_zh": "钢炉",
+      "name_en": "Steel furnace",
+      "batch": "native-batch-01",
+      "status": "第一轮批准 · 参考重绘 v1 · 静态待验收",
+      "runtime_acceptance": "pending",
+      "candidate_source": "images/native-batch-01/steel-furnace-angle-corrected.png",
+      "native_reference": "images/native-base/steel-furnace.png",
+      "shadow_reference": "images/native-base/steel-furnace-shadow.png",
+      "reference_redraw": "reference-redraw-20270101/steel-furnace-reference-redraw.png",
+      "keyframe": "reference-redraw-20270101/steel-furnace-keyframe.png",
+      "shadow_guided_board": "reference-redraw-20270101/steel-furnace-shadow-guided-board.png",
+      "dimensions": {
+        "candidate": [
+          171,
+          174
+        ],
+        "native": [
+          171,
+          174
+        ],
+        "shadow": [
+          277,
+          85
+        ]
+      },
+      "alpha_bbox": {
+        "candidate": [
+          0,
+          10,
+          170,
+          172
+        ],
+        "native": [
+          0,
+          0,
+          171,
+          174
+        ],
+        "shadow": [
+          0,
+          0,
+          277,
+          85
+        ]
+      },
+      "note": "以原生 171×174 主图和 277×85 阴影为锚点，保留机械教红黑铜配色，重绘底部落地与阴影接触区。"
+    },
+    {
+      "id": "electric-inserter",
+      "name_zh": "电力机械臂",
+      "name_en": "Electric inserter",
+      "batch": "native-batch-01",
+      "status": "第一轮批准 · 参考重绘 v1 · 静态待验收",
+      "runtime_acceptance": "pending",
+      "candidate_source": "images/native-batch-01/inserter-platform.png",
+      "native_reference": "images/native-base/inserter-platform.png",
+      "shadow_reference": null,
+      "reference_redraw": "reference-redraw-20270101/electric-inserter-reference-redraw.png",
+      "keyframe": "reference-redraw-20270101/electric-inserter-keyframe.png",
+      "shadow_guided_board": "reference-redraw-20270101/electric-inserter-shadow-guided-board.png",
+      "dimensions": {
+        "candidate": [
+          420,
+          79
+        ],
+        "native": [
+          420,
+          79
+        ],
+        "shadow": null
+      },
+      "alpha_bbox": {
+        "candidate": [
+          31,
+          19,
+          387,
+          68
+        ],
+        "native": [
+          9,
+          0,
+          416,
+          79
+        ],
+        "shadow": null
+      },
+      "note": "保留 4 个 105×79 平台状态和独立手臂图层。原生电力机械臂没有单独导出的 shadow 文件，按原型图层契约保留阴影与接口。",
+      "component_references": [
+        "reference-redraw-20270101/electric-inserter-hand-base-reference.png",
+        "reference-redraw-20270101/electric-inserter-hand-open-reference.png",
+        "reference-redraw-20270101/electric-inserter-hand-closed-reference.png"
+      ]
+    },
+    {
+      "id": "transport-belt",
+      "name_zh": "输送带",
+      "name_en": "Transport belt",
+      "batch": "native-batch-05",
+      "status": "第一轮批准 · 参考重绘 v1 · 静态待验收",
+      "runtime_acceptance": "pending",
+      "candidate_source": "images/native-batch-05/transport-belt.png",
+      "native_reference": "images/native-base/transport-belt-preview.png",
+      "shadow_reference": null,
+      "reference_redraw": "reference-redraw-20270101/transport-belt-reference-redraw.png",
+      "keyframe": "reference-redraw-20270101/transport-belt-keyframe.png",
+      "shadow_guided_board": "reference-redraw-20270101/transport-belt-shadow-guided-board.png",
+      "dimensions": {
+        "candidate": [
+          2048,
+          2560
+        ],
+        "native": [
+          128,
+          128
+        ],
+        "shadow": null
+      },
+      "alpha_bbox": {
+        "candidate": [
+          27,
+          37,
+          2023,
+          2541
+        ],
+        "native": [
+          9,
+          4,
+          119,
+          124
+        ],
+        "shadow": null
+      },
+      "note": "保留 20×16 帧表，提取首帧作为静态叠加检查。带面宽度、箭头节奏和底部链条按原生 128×128 格子锁定。"
+    },
+    {
+      "id": "splitter",
+      "name_zh": "分流器",
+      "name_en": "Splitter",
+      "batch": "native-batch-06",
+      "status": "第一轮批准 · 参考重绘 v1 · 静态待验收",
+      "runtime_acceptance": "pending",
+      "candidate_source": "images/native-batch-06/splitter-north.png",
+      "native_reference": "images/native-base/splitter-north.png",
+      "shadow_reference": "images/native-base/splitter-shadow-preview.png",
+      "reference_redraw": "reference-redraw-20270101/splitter-reference-redraw.png",
+      "keyframe": "reference-redraw-20270101/splitter-keyframe.png",
+      "shadow_guided_board": "reference-redraw-20270101/splitter-shadow-guided-board.png",
+      "dimensions": {
+        "candidate": [
+          1280,
+          280
+        ],
+        "native": [
+          1280,
+          280
+        ],
+        "shadow": [
+          128,
+          128
+        ]
+      },
+      "alpha_bbox": {
+        "candidate": [
+          0,
+          4,
+          1280,
+          280
+        ],
+        "native": [
+          0,
+          4,
+          1280,
+          280
+        ],
+        "shadow": [
+          23,
+          26,
+          110,
+          110
+        ]
+      },
+      "note": "按原生四向 1280×280 帧表和 128×128 阴影参考重绘，检查顶部补片与阴影接触区。"
+    },
+    {
+      "id": "underground-belt",
+      "name_zh": "地下传送带",
+      "name_en": "Underground belt",
+      "batch": "native-batch-07",
+      "status": "第一轮批准 · 参考重绘 v1 · 静态待验收",
+      "runtime_acceptance": "pending",
+      "candidate_source": "images/native-batch-07/underground-belt-structure.png",
+      "native_reference": "images/native-base/underground-belt-structure.png",
+      "shadow_reference": "images/native-base/underground-belt-shadow-preview.png",
+      "reference_redraw": "reference-redraw-20270101/underground-belt-reference-redraw.png",
+      "keyframe": "reference-redraw-20270101/underground-belt-keyframe.png",
+      "shadow_guided_board": "reference-redraw-20270101/underground-belt-shadow-guided-board.png",
+      "dimensions": {
+        "candidate": [
+          768,
+          768
+        ],
+        "native": [
+          768,
+          768
+        ],
+        "shadow": [
+          192,
+          192
+        ]
+      },
+      "alpha_bbox": {
+        "candidate": [
+          42,
+          53,
+          738,
+          715
+        ],
+        "native": [
+          42,
+          53,
+          738,
+          715
+        ],
+        "shadow": [
+          51,
+          69,
+          177,
+          143
+        ]
+      },
+      "note": "锁定 768×768 结构图和 192×192 阴影参考，前后端点、箭头方向与埋地落点保持原生占地。"
+    },
+    {
+      "id": "pipe-to-ground",
+      "name_zh": "地下管道",
+      "name_en": "Pipe to ground",
+      "batch": "native-batch-13",
+      "status": "第一轮批准 · 参考重绘 v1 · 静态待验收",
+      "runtime_acceptance": "pending",
+      "candidate_source": "images/native-batch-13/pipe-to-ground-up.png",
+      "native_reference": "images/native-base/pipe-to-ground-up.png",
+      "shadow_reference": "images/native-base/pipe-to-ground-preview.png",
+      "reference_redraw": "reference-redraw-20270101/pipe-to-ground-reference-redraw.png",
+      "keyframe": "reference-redraw-20270101/pipe-to-ground-keyframe.png",
+      "shadow_guided_board": "reference-redraw-20270101/pipe-to-ground-shadow-guided-board.png",
+      "dimensions": {
+        "candidate": [
+          128,
+          128
+        ],
+        "native": [
+          128,
+          128
+        ],
+        "shadow": [
+          256,
+          256
+        ]
+      },
+      "alpha_bbox": {
+        "candidate": [
+          32,
+          12,
+          112,
+          96
+        ],
+        "native": [
+          32,
+          12,
+          112,
+          96
+        ],
+        "shadow": [
+          32,
+          12,
+          232,
+          241
+        ]
+      },
+      "note": "锁定四方向 128×128 端点和 256×256 原生阴影预览，按流体接口位置修整底座和压力法兰."
+    }
+  ]
+}

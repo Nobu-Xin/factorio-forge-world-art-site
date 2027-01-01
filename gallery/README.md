@@ -24,3 +24,10 @@
 
 
 
+
+## 第一轮批准资产参考重绘
+
+- 交互页面：[reference-redraw-20270101.html](reference-redraw-20270101.html)
+- 版本清单：[reference-redraw-20270101/manifest.json](reference-redraw-20270101/manifest.json)
+- 范围：钢炉、电力机械臂、输送带、分流器、地下传送带、地下管道。
+- 状态：静态待验收，原始候选保留，按原生占地和阴影基准生成。
