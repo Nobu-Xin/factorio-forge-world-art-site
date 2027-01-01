@@ -1,0 +1,358 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Forge World · 原生角度与结构语言重绘 v5</title>
+<style>
+:root{--bg:#120b09;--panel:#251610;--panel2:#321b13;--line:#86542f;--gold:#e2b15c;--gold2:#f3d596;--red:#9e3029;--muted:#c7ad86;--ink:#f6e5c3;--ok:#9cc8a3;--warn:#e5a45c}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(circle at 15% 0,#3a1b11 0,#170c09 42%,#0c0807 100%);color:var(--ink);font:15px/1.6 "Segoe UI","Microsoft YaHei",sans-serif}a{color:var(--gold2);text-decoration:none}a:hover{text-decoration:underline}.hero{border-bottom:1px solid var(--line);padding:38px 26px 24px;background:linear-gradient(180deg,rgba(20,9,7,.86),rgba(20,9,7,.6));position:sticky;top:0;z-index:4;backdrop-filter:blur(10px)}.hero-inner{max-width:1280px;margin:auto}.eyebrow{color:var(--gold);letter-spacing:.16em;text-transform:uppercase;font-size:12px}.hero h1{margin:8px 0 6px;font:34px Georgia,serif;color:var(--gold2);letter-spacing:.04em}.hero p{margin:0;color:var(--muted);max-width:960px}.nav{display:flex;gap:10px;flex-wrap:wrap;margin-top:20px}.nav a,.nav button{border:1px solid var(--line);background:#21120d;color:var(--ink);padding:8px 12px;border-radius:999px;cursor:pointer;font:inherit}.nav a.active,.nav button.active{background:var(--red);border-color:var(--gold);color:#fff3d6}.wrap{max-width:1280px;margin:auto;padding:28px 26px 80px}.notice{border:1px solid #a26737;background:linear-gradient(90deg,#3a2015,#25150f);padding:14px 16px;margin-bottom:24px;color:#efd2a2}.stats{display:grid;grid-template-columns:repeat(4,minmax(140px,1fr));gap:12px;margin-bottom:24px}.stat{border:1px solid var(--line);background:rgba(38,21,15,.86);padding:14px 16px}.stat strong{display:block;font:24px Georgia,serif;color:var(--gold2)}.stat span{color:var(--muted);font-size:12px}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}.card{background:linear-gradient(180deg,rgba(54,29,20,.94),rgba(30,16,12,.94));border:1px solid #754524;box-shadow:0 14px 34px rgba(0,0,0,.34);overflow:hidden;transition:transform .18s,border-color .18s}.card:hover{transform:translateY(-4px);border-color:var(--gold)}.card.hidden{display:none}.card-head{padding:16px 18px 12px;border-bottom:1px solid #5b3422;display:flex;justify-content:space-between;gap:10px}.card h2{margin:0;color:var(--gold2);font:24px Georgia,serif}.sub{color:var(--muted);font-size:12px}.state{color:var(--ok);font-size:12px;border:1px solid #5e8c68;padding:3px 7px;border-radius:999px;white-space:nowrap;height:max-content}.board{display:block;width:100%;background:#17100d;cursor:zoom-in}.body{padding:14px 18px 18px}.tags{display:flex;flex-wrap:wrap;gap:7px;margin-bottom:10px}.tag{border:1px solid #84502d;color:#e8c48b;border-radius:999px;padding:3px 8px;font-size:11px}.desc{color:#e4ceb0;margin:0 0 12px}.details{display:grid;grid-template-columns:1fr 1fr;gap:8px;color:var(--muted);font-size:12px}.details div{background:#21130e;border:1px solid #53311f;padding:8px}.details b{display:block;color:#e8c88f;font-weight:500}.links{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}.links a,.links button{border:1px solid #79502e;background:#1c100c;color:#f0d294;padding:6px 8px;font-size:12px;cursor:pointer}.foot{margin-top:26px;padding:14px 16px;border-top:1px solid var(--line);color:var(--muted);font-size:12px}.modal{position:fixed;inset:0;background:rgba(0,0,0,.78);display:none;align-items:center;justify-content:center;padding:20px;z-index:10}.modal.open{display:flex}.modal img{max-width:min(1200px,96vw);max-height:90vh;border:1px solid var(--gold);background:#18100c}.close{position:fixed;right:22px;top:16px;color:var(--gold2);font-size:32px;cursor:pointer}@media(max-width:850px){.grid{grid-template-columns:1fr}.stats{grid-template-columns:repeat(2,minmax(140px,1fr))}.hero{position:static}.hero h1{font-size:28px}}@media(max-width:500px){.wrap,.hero{padding-left:14px;padding-right:14px}.stats{grid-template-columns:1fr 1fr}.details{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header class="hero"><div class="hero-inner"><div class="eyebrow">Forge World · Native Reskin Lab</div><h1>第一轮批准资产 · 原生角度与结构语言重绘 v5</h1><p>本轮重新生成结构语言，不再停留在材质换色。Factorio 原生角度、轮廓、帧表、占地和透明区保持不变。通过高评分机械教候选的管路、法兰、装甲分区、链条和黄铜识别件被压回原生透明区，运行时仍需在 Factorio 中验收。</p><nav class="nav"><a href="index.html">返回美术画廊</a><a href="../p0/">返回 P0</a><button class="active" data-filter="all">全部六类</button><button data-filter="shadow">有独立阴影参考</button><button data-filter="frame">含帧表 / 状态图</button></nav></div></header>
+<main class="wrap"><div class="notice"><strong>审批范围</strong> 本轮六类资产统一采用结构语言重绘。优先资产来自高评分机械教候选，其余资产沿用同一套红黑装甲、黄铜识别件和原生透明区规则。所有新图仍标注为“原生角度锁定 · 静态待验收”，不等同于游戏内通过。</div><section class="stats"><div class="stat"><strong id="count">6</strong><span>本轮资产</span></div><div class="stat"><strong>V5</strong><span>结构语言重绘</span></div><div class="stat"><strong id="shadowCount">5</strong><span>有独立阴影或占地基准</span></div><div class="stat"><strong>0</strong><span>未获许可原始素材</span></div></section><section class="grid" id="grid"></section><div class="foot">版本 2027.01.01-native-style-transfer-v5 · 生成内容为本项目原创参考重绘与原生资产对照 · 运行时验收状态 pending · 公开发布不包含凭据、临时文件或未获再分发许可的战锤原始素材。</div></main>
+<div class="modal" id="modal"><div class="close" id="close">×</div><img id="zoom" alt="放大预览"></div>
+<script>
+const DATA={
+  "title": "第一轮批准资产 · 原生角度与结构语言重绘 v5",
+  "version": "2027.01.01-native-style-transfer-v5",
+  "generated_utc": "2027-01-01T22:55:00Z",
+  "status": "原生角度锁定 · 结构语言重绘 · 静态待验收",
+  "style_policy": "高评分机械教候选只提供结构语言，所有像素被压回 Factorio 原生透明区、角度、占地和帧布局。",
+  "assets": [
+    {
+      "id": "steel-furnace",
+      "name_zh": "钢炉",
+      "name_en": "Steel furnace",
+      "batch": "native-batch-01",
+      "status": "原生角度锁定 · 结构语言重绘 · 静态待验收",
+      "runtime_acceptance": "pending",
+      "geometry_source": "images/native-base/steel-furnace.png",
+      "native_reference": "images/native-base/steel-furnace.png",
+      "style_source": "images/native-batch-01/steel-furnace-angle-corrected.png",
+      "style_method": "fit-style-to-native-alpha",
+      "shadow_reference": "images/native-base/steel-furnace-shadow.png",
+      "reference_redraw": "reference-redraw-20270101-v5/steel-furnace-native-angle-style-v5.png",
+      "keyframe": "reference-redraw-20270101-v5/steel-furnace-native-angle-style-v5.png",
+      "style_transfer_board": "reference-redraw-20270101-v5/steel-furnace-style-transfer-board-v5.png",
+      "icon": "reference-redraw-20270101-v5/steel-furnace-icon-style-v5.png",
+      "dimensions": {
+        "native": [
+          171,
+          174
+        ],
+        "redraw": [
+          171,
+          174
+        ],
+        "style": [
+          171,
+          174
+        ]
+      },
+      "alpha_bbox": {
+        "native": [
+          0,
+          0,
+          171,
+          174
+        ],
+        "redraw": [
+          0,
+          0,
+          171,
+          174
+        ]
+      },
+      "alpha_iou": 1.0,
+      "bbox_iou": 1.0,
+      "angle_lock": "native Factorio angle, frame contract and footprint",
+      "note": "钢炉保留原生三分之四视角，移植候选的排烟筒、铆接面板、红色装甲分区和黄铜识别件。",
+      "rule": "钢炉保留原生三分之四视角，移植候选的排烟筒、铆接面板、红色装甲分区和黄铜识别件。",
+      "priority_pass": true
+    },
+    {
+      "id": "electric-inserter",
+      "name_zh": "电力机械臂",
+      "name_en": "Electric inserter",
+      "batch": "native-batch-01",
+      "status": "原生角度锁定 · 结构语言重绘 · 静态待验收",
+      "runtime_acceptance": "pending",
+      "geometry_source": "images/native-base/inserter-platform.png",
+      "native_reference": "images/native-base/inserter-platform.png",
+      "style_source": "images/native-batch-01/inserter-platform.png",
+      "style_method": "fit-style-to-native-alpha",
+      "shadow_reference": null,
+      "reference_redraw": "reference-redraw-20270101-v5/electric-inserter-native-angle-style-v5.png",
+      "keyframe": "reference-redraw-20270101-v5/electric-inserter-native-angle-style-v5.png",
+      "style_transfer_board": "reference-redraw-20270101-v5/electric-inserter-style-transfer-board-v5.png",
+      "icon": "reference-redraw-20270101-v5/electric-inserter-icon-style-v5.png",
+      "dimensions": {
+        "native": [
+          420,
+          79
+        ],
+        "redraw": [
+          420,
+          79
+        ],
+        "style": [
+          420,
+          79
+        ]
+      },
+      "alpha_bbox": {
+        "native": [
+          9,
+          0,
+          416,
+          79
+        ],
+        "redraw": [
+          9,
+          0,
+          416,
+          79
+        ]
+      },
+      "alpha_iou": 1.0,
+      "bbox_iou": 1.0,
+      "angle_lock": "native Factorio angle, frame contract and footprint",
+      "note": "机械臂平台保留四状态横向帧表，移植候选的深红底座、黄铜护圈、黑铁轴承和高光边缘。",
+      "rule": "机械臂平台保留四状态横向帧表，移植候选的深红底座、黄铜护圈、黑铁轴承和高光边缘。",
+      "priority_pass": true
+    },
+    {
+      "id": "transport-belt",
+      "name_zh": "输送带",
+      "name_en": "Transport belt",
+      "batch": "native-batch-05",
+      "status": "原生角度锁定 · 结构语言重绘 · 静态待验收",
+      "runtime_acceptance": "pending",
+      "geometry_source": "images/native-base/transport-belt.png",
+      "native_reference": "images/native-base/transport-belt.png",
+      "style_source": "images/native-batch-05/transport-belt.png",
+      "style_method": "same-layout-style-transfer",
+      "shadow_reference": null,
+      "reference_redraw": "reference-redraw-20270101-v5/transport-belt-native-angle-style-v5.png",
+      "keyframe": "reference-redraw-20270101-v5/transport-belt-native-angle-style-v5.png",
+      "style_transfer_board": "reference-redraw-20270101-v5/transport-belt-style-transfer-board-v5.png",
+      "icon": "reference-redraw-20270101-v5/transport-belt-icon-style-v5.png",
+      "dimensions": {
+        "native": [
+          2048,
+          2560
+        ],
+        "redraw": [
+          2048,
+          2560
+        ],
+        "style": [
+          2048,
+          2560
+        ]
+      },
+      "alpha_bbox": {
+        "native": [
+          27,
+          37,
+          2023,
+          2541
+        ],
+        "redraw": [
+          27,
+          37,
+          2023,
+          2541
+        ]
+      },
+      "alpha_iou": 1.0,
+      "bbox_iou": 1.0,
+      "angle_lock": "native Factorio angle, frame contract and footprint",
+      "note": "输送带保留原生 20×16 帧表和箭头方向，移植候选的链条、红色护板、黄铜箭头和磨损阴影。",
+      "rule": "输送带保留原生 20×16 帧表和箭头方向，移植候选的链条、红色护板、黄铜箭头和磨损阴影。",
+      "priority_pass": true
+    },
+    {
+      "id": "splitter",
+      "name_zh": "分流器",
+      "name_en": "Splitter",
+      "batch": "native-batch-06",
+      "status": "原生角度锁定 · 结构语言重绘 · 静态待验收",
+      "runtime_acceptance": "pending",
+      "geometry_source": "images/native-base/splitter-north.png",
+      "native_reference": "images/native-base/splitter-north.png",
+      "style_source": "images/native-batch-06/splitter-north.png",
+      "style_method": "same-layout-style-transfer",
+      "shadow_reference": "images/native-base/splitter-shadow-preview.png",
+      "reference_redraw": "reference-redraw-20270101-v5/splitter-native-angle-style-v5.png",
+      "keyframe": "reference-redraw-20270101-v5/splitter-native-angle-style-v5.png",
+      "style_transfer_board": "reference-redraw-20270101-v5/splitter-style-transfer-board-v5.png",
+      "icon": "reference-redraw-20270101-v5/splitter-icon-style-v5.png",
+      "dimensions": {
+        "native": [
+          1280,
+          280
+        ],
+        "redraw": [
+          1280,
+          280
+        ],
+        "style": [
+          1280,
+          280
+        ]
+      },
+      "alpha_bbox": {
+        "native": [
+          0,
+          4,
+          1280,
+          280
+        ],
+        "redraw": [
+          0,
+          4,
+          1280,
+          280
+        ]
+      },
+      "alpha_iou": 1.0,
+      "bbox_iou": 1.0,
+      "angle_lock": "native Factorio angle, frame contract and footprint",
+      "note": "分流器入口、出口、顶面角度和四向帧表不变，移植候选的红黑装甲、黄铜法兰和分流标识。",
+      "rule": "分流器入口、出口、顶面角度和四向帧表不变，移植候选的红黑装甲、黄铜法兰和分流标识。",
+      "priority_pass": false
+    },
+    {
+      "id": "underground-belt",
+      "name_zh": "地下传送带",
+      "name_en": "Underground belt",
+      "batch": "native-batch-07",
+      "status": "原生角度锁定 · 结构语言重绘 · 静态待验收",
+      "runtime_acceptance": "pending",
+      "geometry_source": "images/native-base/underground-belt-structure.png",
+      "native_reference": "images/native-base/underground-belt-structure.png",
+      "style_source": "images/native-batch-07/underground-belt-structure.png",
+      "style_method": "same-layout-style-transfer",
+      "shadow_reference": "images/native-base/underground-belt-shadow-preview.png",
+      "reference_redraw": "reference-redraw-20270101-v5/underground-belt-native-angle-style-v5.png",
+      "keyframe": "reference-redraw-20270101-v5/underground-belt-native-angle-style-v5.png",
+      "style_transfer_board": "reference-redraw-20270101-v5/underground-belt-style-transfer-board-v5.png",
+      "icon": "reference-redraw-20270101-v5/underground-belt-icon-style-v5.png",
+      "dimensions": {
+        "native": [
+          768,
+          768
+        ],
+        "redraw": [
+          768,
+          768
+        ],
+        "style": [
+          768,
+          768
+        ]
+      },
+      "alpha_bbox": {
+        "native": [
+          42,
+          53,
+          738,
+          715
+        ],
+        "redraw": [
+          42,
+          53,
+          738,
+          715
+        ]
+      },
+      "alpha_iou": 1.0,
+      "bbox_iou": 1.0,
+      "angle_lock": "native Factorio angle, frame contract and footprint",
+      "note": "地下传送带保持原生埋地结构和端点位置，移植候选的装甲边框、铜色导轨和深色开口。",
+      "rule": "地下传送带保持原生埋地结构和端点位置，移植候选的装甲边框、铜色导轨和深色开口。",
+      "priority_pass": false
+    },
+    {
+      "id": "pipe-to-ground",
+      "name_zh": "地下管道",
+      "name_en": "Pipe to ground",
+      "batch": "native-batch-13",
+      "status": "原生角度锁定 · 结构语言重绘 · 静态待验收",
+      "runtime_acceptance": "pending",
+      "geometry_source": "images/native-base/pipe-to-ground-up.png",
+      "native_reference": "images/native-base/pipe-to-ground-up.png",
+      "style_source": "images/native-batch-13/pipe-to-ground-up.png",
+      "style_method": "same-layout-style-transfer",
+      "shadow_reference": "images/native-base/pipe-to-ground-preview.png",
+      "reference_redraw": "reference-redraw-20270101-v5/pipe-to-ground-native-angle-style-v5.png",
+      "keyframe": "reference-redraw-20270101-v5/pipe-to-ground-native-angle-style-v5.png",
+      "style_transfer_board": "reference-redraw-20270101-v5/pipe-to-ground-style-transfer-board-v5.png",
+      "icon": "reference-redraw-20270101-v5/pipe-to-ground-icon-style-v5.png",
+      "dimensions": {
+        "native": [
+          128,
+          128
+        ],
+        "redraw": [
+          128,
+          128
+        ],
+        "style": [
+          128,
+          128
+        ]
+      },
+      "alpha_bbox": {
+        "native": [
+          32,
+          12,
+          112,
+          96
+        ],
+        "redraw": [
+          32,
+          12,
+          112,
+          96
+        ]
+      },
+      "alpha_iou": 1.0,
+      "bbox_iou": 1.0,
+      "angle_lock": "native Factorio angle, frame contract and footprint",
+      "note": "地下管道保留原生四方向管口和流体接口，移植候选的压力法兰、暗红管体和黄铜锁环。",
+      "rule": "地下管道保留原生四方向管口和流体接口，移植候选的压力法兰、暗红管体和黄铜锁环。",
+      "priority_pass": true
+    }
+  ]
+}
+const grid=document.querySelector('#grid'),count=document.querySelector('#count'),shadowCount=document.querySelector('#shadowCount');
+const base='reference-redraw-20270101-v5/';
+function assetPath(p){return p || '';}
+function dim(v){return v ? v.join(' × ') : '原生图层保留';}
+function box(v){return v ? v.join(', ') : '无';}
+function card(a){
+  const hasFrame=(a.dimensions.native?.[0]>128 || a.dimensions.native?.[1]>128 || a.dimensions.native?.[0]===420);
+  const reskin=a.dimensions.redraw || a.dimensions.native;
+  const bbox=a.alpha_bbox.reskin || a.alpha_bbox.native;
+  return `<article class="card" data-has-shadow="${a.shadow_reference?'1':'0'}" data-has-frame="${hasFrame?'1':'0'}">
+    <div class="card-head"><div><h2>${a.name_zh}</h2><div class="sub">${a.name_en} · ${a.batch}</div></div><span class="state">原生角度锁定 · 静态待验收</span></div>
+    <img class="board" src="${assetPath(a.style_transfer_board)}" data-zoom="${assetPath(a.style_transfer_board)}" alt="${a.name_zh} 结构语言重绘展板">
+    <div class="body"><div class="tags"><span class="tag">${a.priority_pass ? "结构语言重绘 v5" : "原生角度锁定 v5"}</span><span class="tag">${a.runtime_acceptance}</span>${a.shadow_reference?'<span class="tag">独立阴影参考</span>':'<span class="tag">原生图层阴影</span>'}</div>
+      <p class="desc">${a.note}</p><div class="details"><div><b>原生尺寸</b>${dim(a.dimensions.native)}</div><div><b>结构重绘尺寸</b>${dim(reskin)}</div><div><b>阴影基准</b>${dim(a.dimensions.shadow)}</div><div><b>透明像素框</b>${box(bbox)}</div></div>
+      <div class="links"><a href="${assetPath(a.reference_redraw)}" target="_blank">打开结构语言重绘</a><a href="${assetPath(a.keyframe)}" target="_blank">打开原生帧表</a>${a.shadow_reference?`<a href="${assetPath(a.shadow_reference)}" target="_blank">打开阴影基准</a>`:''}<button data-copy="${assetPath(a.reference_redraw)}">复制对象路径</button></div>
+    </div></article>`;
+}
+grid.innerHTML=DATA.assets.map(card).join('');
+document.querySelectorAll('.board').forEach(i=>i.onclick=()=>{document.querySelector('#zoom').src=i.dataset.zoom;document.querySelector('#modal').classList.add('open')});
+document.querySelector('#close').onclick=()=>document.querySelector('#modal').classList.remove('open');
+document.querySelector('#modal').onclick=e=>{if(e.target.id==='modal')e.currentTarget.classList.remove('open')};
+document.querySelectorAll('[data-copy]').forEach(b=>b.onclick=async()=>{await navigator.clipboard.writeText(b.dataset.copy);const t=b.textContent;b.textContent='已复制';setTimeout(()=>b.textContent=t,900)});
+document.querySelectorAll('[data-filter]').forEach(b=>b.onclick=()=>{document.querySelectorAll('[data-filter]').forEach(x=>x.classList.remove('active'));b.classList.add('active');const f=b.dataset.filter;document.querySelectorAll('.card').forEach(c=>c.classList.toggle('hidden',f==='shadow'?c.dataset.hasShadow!=='1':f==='frame'?c.dataset.hasFrame!=='1':false));count.textContent=[...document.querySelectorAll('.card:not(.hidden)')].length});
+</script>
+</body></html>
+
+
+

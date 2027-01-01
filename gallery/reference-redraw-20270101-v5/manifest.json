@@ -1,0 +1,315 @@
+{
+  "title": "第一轮批准资产 · 原生角度与结构语言重绘 v5",
+  "version": "2027.01.01-native-style-transfer-v5",
+  "generated_utc": "2027-01-01T22:55:00Z",
+  "status": "原生角度锁定 · 结构语言重绘 · 静态待验收",
+  "style_policy": "高评分机械教候选只提供结构语言，所有像素被压回 Factorio 原生透明区、角度、占地和帧布局。",
+  "assets": [
+    {
+      "id": "steel-furnace",
+      "name_zh": "钢炉",
+      "name_en": "Steel furnace",
+      "batch": "native-batch-01",
+      "status": "原生角度锁定 · 结构语言重绘 · 静态待验收",
+      "runtime_acceptance": "pending",
+      "geometry_source": "images/native-base/steel-furnace.png",
+      "native_reference": "images/native-base/steel-furnace.png",
+      "style_source": "images/native-batch-01/steel-furnace-angle-corrected.png",
+      "style_method": "fit-style-to-native-alpha",
+      "shadow_reference": "images/native-base/steel-furnace-shadow.png",
+      "reference_redraw": "reference-redraw-20270101-v5/steel-furnace-native-angle-style-v5.png",
+      "keyframe": "reference-redraw-20270101-v5/steel-furnace-native-angle-style-v5.png",
+      "style_transfer_board": "reference-redraw-20270101-v5/steel-furnace-style-transfer-board-v5.png",
+      "icon": "reference-redraw-20270101-v5/steel-furnace-icon-style-v5.png",
+      "dimensions": {
+        "native": [
+          171,
+          174
+        ],
+        "redraw": [
+          171,
+          174
+        ],
+        "style": [
+          171,
+          174
+        ]
+      },
+      "alpha_bbox": {
+        "native": [
+          0,
+          0,
+          171,
+          174
+        ],
+        "redraw": [
+          0,
+          0,
+          171,
+          174
+        ]
+      },
+      "alpha_iou": 1.0,
+      "bbox_iou": 1.0,
+      "angle_lock": "native Factorio angle, frame contract and footprint",
+      "note": "钢炉保留原生三分之四视角，移植候选的排烟筒、铆接面板、红色装甲分区和黄铜识别件。",
+      "rule": "钢炉保留原生三分之四视角，移植候选的排烟筒、铆接面板、红色装甲分区和黄铜识别件。",
+      "priority_pass": true
+    },
+    {
+      "id": "electric-inserter",
+      "name_zh": "电力机械臂",
+      "name_en": "Electric inserter",
+      "batch": "native-batch-01",
+      "status": "原生角度锁定 · 结构语言重绘 · 静态待验收",
+      "runtime_acceptance": "pending",
+      "geometry_source": "images/native-base/inserter-platform.png",
+      "native_reference": "images/native-base/inserter-platform.png",
+      "style_source": "images/native-batch-01/inserter-platform.png",
+      "style_method": "fit-style-to-native-alpha",
+      "shadow_reference": null,
+      "reference_redraw": "reference-redraw-20270101-v5/electric-inserter-native-angle-style-v5.png",
+      "keyframe": "reference-redraw-20270101-v5/electric-inserter-native-angle-style-v5.png",
+      "style_transfer_board": "reference-redraw-20270101-v5/electric-inserter-style-transfer-board-v5.png",
+      "icon": "reference-redraw-20270101-v5/electric-inserter-icon-style-v5.png",
+      "dimensions": {
+        "native": [
+          420,
+          79
+        ],
+        "redraw": [
+          420,
+          79
+        ],
+        "style": [
+          420,
+          79
+        ]
+      },
+      "alpha_bbox": {
+        "native": [
+          9,
+          0,
+          416,
+          79
+        ],
+        "redraw": [
+          9,
+          0,
+          416,
+          79
+        ]
+      },
+      "alpha_iou": 1.0,
+      "bbox_iou": 1.0,
+      "angle_lock": "native Factorio angle, frame contract and footprint",
+      "note": "机械臂平台保留四状态横向帧表，移植候选的深红底座、黄铜护圈、黑铁轴承和高光边缘。",
+      "rule": "机械臂平台保留四状态横向帧表，移植候选的深红底座、黄铜护圈、黑铁轴承和高光边缘。",
+      "priority_pass": true
+    },
+    {
+      "id": "transport-belt",
+      "name_zh": "输送带",
+      "name_en": "Transport belt",
+      "batch": "native-batch-05",
+      "status": "原生角度锁定 · 结构语言重绘 · 静态待验收",
+      "runtime_acceptance": "pending",
+      "geometry_source": "images/native-base/transport-belt.png",
+      "native_reference": "images/native-base/transport-belt.png",
+      "style_source": "images/native-batch-05/transport-belt.png",
+      "style_method": "same-layout-style-transfer",
+      "shadow_reference": null,
+      "reference_redraw": "reference-redraw-20270101-v5/transport-belt-native-angle-style-v5.png",
+      "keyframe": "reference-redraw-20270101-v5/transport-belt-native-angle-style-v5.png",
+      "style_transfer_board": "reference-redraw-20270101-v5/transport-belt-style-transfer-board-v5.png",
+      "icon": "reference-redraw-20270101-v5/transport-belt-icon-style-v5.png",
+      "dimensions": {
+        "native": [
+          2048,
+          2560
+        ],
+        "redraw": [
+          2048,
+          2560
+        ],
+        "style": [
+          2048,
+          2560
+        ]
+      },
+      "alpha_bbox": {
+        "native": [
+          27,
+          37,
+          2023,
+          2541
+        ],
+        "redraw": [
+          27,
+          37,
+          2023,
+          2541
+        ]
+      },
+      "alpha_iou": 1.0,
+      "bbox_iou": 1.0,
+      "angle_lock": "native Factorio angle, frame contract and footprint",
+      "note": "输送带保留原生 20×16 帧表和箭头方向，移植候选的链条、红色护板、黄铜箭头和磨损阴影。",
+      "rule": "输送带保留原生 20×16 帧表和箭头方向，移植候选的链条、红色护板、黄铜箭头和磨损阴影。",
+      "priority_pass": true
+    },
+    {
+      "id": "splitter",
+      "name_zh": "分流器",
+      "name_en": "Splitter",
+      "batch": "native-batch-06",
+      "status": "原生角度锁定 · 结构语言重绘 · 静态待验收",
+      "runtime_acceptance": "pending",
+      "geometry_source": "images/native-base/splitter-north.png",
+      "native_reference": "images/native-base/splitter-north.png",
+      "style_source": "images/native-batch-06/splitter-north.png",
+      "style_method": "same-layout-style-transfer",
+      "shadow_reference": "images/native-base/splitter-shadow-preview.png",
+      "reference_redraw": "reference-redraw-20270101-v5/splitter-native-angle-style-v5.png",
+      "keyframe": "reference-redraw-20270101-v5/splitter-native-angle-style-v5.png",
+      "style_transfer_board": "reference-redraw-20270101-v5/splitter-style-transfer-board-v5.png",
+      "icon": "reference-redraw-20270101-v5/splitter-icon-style-v5.png",
+      "dimensions": {
+        "native": [
+          1280,
+          280
+        ],
+        "redraw": [
+          1280,
+          280
+        ],
+        "style": [
+          1280,
+          280
+        ]
+      },
+      "alpha_bbox": {
+        "native": [
+          0,
+          4,
+          1280,
+          280
+        ],
+        "redraw": [
+          0,
+          4,
+          1280,
+          280
+        ]
+      },
+      "alpha_iou": 1.0,
+      "bbox_iou": 1.0,
+      "angle_lock": "native Factorio angle, frame contract and footprint",
+      "note": "分流器入口、出口、顶面角度和四向帧表不变，移植候选的红黑装甲、黄铜法兰和分流标识。",
+      "rule": "分流器入口、出口、顶面角度和四向帧表不变，移植候选的红黑装甲、黄铜法兰和分流标识。",
+      "priority_pass": false
+    },
+    {
+      "id": "underground-belt",
+      "name_zh": "地下传送带",
+      "name_en": "Underground belt",
+      "batch": "native-batch-07",
+      "status": "原生角度锁定 · 结构语言重绘 · 静态待验收",
+      "runtime_acceptance": "pending",
+      "geometry_source": "images/native-base/underground-belt-structure.png",
+      "native_reference": "images/native-base/underground-belt-structure.png",
+      "style_source": "images/native-batch-07/underground-belt-structure.png",
+      "style_method": "same-layout-style-transfer",
+      "shadow_reference": "images/native-base/underground-belt-shadow-preview.png",
+      "reference_redraw": "reference-redraw-20270101-v5/underground-belt-native-angle-style-v5.png",
+      "keyframe": "reference-redraw-20270101-v5/underground-belt-native-angle-style-v5.png",
+      "style_transfer_board": "reference-redraw-20270101-v5/underground-belt-style-transfer-board-v5.png",
+      "icon": "reference-redraw-20270101-v5/underground-belt-icon-style-v5.png",
+      "dimensions": {
+        "native": [
+          768,
+          768
+        ],
+        "redraw": [
+          768,
+          768
+        ],
+        "style": [
+          768,
+          768
+        ]
+      },
+      "alpha_bbox": {
+        "native": [
+          42,
+          53,
+          738,
+          715
+        ],
+        "redraw": [
+          42,
+          53,
+          738,
+          715
+        ]
+      },
+      "alpha_iou": 1.0,
+      "bbox_iou": 1.0,
+      "angle_lock": "native Factorio angle, frame contract and footprint",
+      "note": "地下传送带保持原生埋地结构和端点位置，移植候选的装甲边框、铜色导轨和深色开口。",
+      "rule": "地下传送带保持原生埋地结构和端点位置，移植候选的装甲边框、铜色导轨和深色开口。",
+      "priority_pass": false
+    },
+    {
+      "id": "pipe-to-ground",
+      "name_zh": "地下管道",
+      "name_en": "Pipe to ground",
+      "batch": "native-batch-13",
+      "status": "原生角度锁定 · 结构语言重绘 · 静态待验收",
+      "runtime_acceptance": "pending",
+      "geometry_source": "images/native-base/pipe-to-ground-up.png",
+      "native_reference": "images/native-base/pipe-to-ground-up.png",
+      "style_source": "images/native-batch-13/pipe-to-ground-up.png",
+      "style_method": "same-layout-style-transfer",
+      "shadow_reference": "images/native-base/pipe-to-ground-preview.png",
+      "reference_redraw": "reference-redraw-20270101-v5/pipe-to-ground-native-angle-style-v5.png",
+      "keyframe": "reference-redraw-20270101-v5/pipe-to-ground-native-angle-style-v5.png",
+      "style_transfer_board": "reference-redraw-20270101-v5/pipe-to-ground-style-transfer-board-v5.png",
+      "icon": "reference-redraw-20270101-v5/pipe-to-ground-icon-style-v5.png",
+      "dimensions": {
+        "native": [
+          128,
+          128
+        ],
+        "redraw": [
+          128,
+          128
+        ],
+        "style": [
+          128,
+          128
+        ]
+      },
+      "alpha_bbox": {
+        "native": [
+          32,
+          12,
+          112,
+          96
+        ],
+        "redraw": [
+          32,
+          12,
+          112,
+          96
+        ]
+      },
+      "alpha_iou": 1.0,
+      "bbox_iou": 1.0,
+      "angle_lock": "native Factorio angle, frame contract and footprint",
+      "note": "地下管道保留原生四方向管口和流体接口，移植候选的压力法兰、暗红管体和黄铜锁环。",
+      "rule": "地下管道保留原生四方向管口和流体接口，移植候选的压力法兰、暗红管体和黄铜锁环。",
+      "priority_pass": true
+    }
+  ]
+}
