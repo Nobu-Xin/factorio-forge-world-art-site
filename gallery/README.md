@@ -31,3 +31,10 @@
 - 版本清单：[reference-redraw-20270101/manifest.json](reference-redraw-20270101/manifest.json)
 - 范围：钢炉、电力机械臂、输送带、分流器、地下传送带、地下管道。
 - 状态：静态待验收，原始候选保留，按原生占地和阴影基准生成。
+
+## 第二轮阴影与占地对齐 v2
+
+- 交互页面：[reference-redraw-20270101-v2.html](reference-redraw-20270101-v2.html)
+- 版本清单：[reference-redraw-20270101-v2/manifest.json](reference-redraw-20270101-v2/manifest.json)
+- 重点：候选首帧、原生首帧、锚点叠加、透明像素框、对齐后占地框。
+- 结论：六类资产静态占地对齐通过，运行时阴影层顺序和连接状态待 Factorio 验收。
