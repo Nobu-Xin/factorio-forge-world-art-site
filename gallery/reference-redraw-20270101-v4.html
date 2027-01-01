@@ -10,13 +10,13 @@
 </head>
 <body>
 <header class="hero"><div class="hero-inner"><div class="eyebrow">Forge World · Native Reskin Lab</div><h1>第一轮批准资产 · 原生角度与材质精修 v4</h1><p>本轮保持 Factorio 原生角度、轮廓、帧表、阴影与占地，仅对钢炉、电力机械臂、输送带和地下管道进行材质层精修。通过暖灰金属、火星红、旧黄铜和边缘高光改善小尺寸识别度，运行时仍需在 Factorio 中验收。</p><nav class="nav"><a href="index.html">返回美术画廊</a><a href="../p0/">返回 P0</a><button class="active" data-filter="all">全部六类</button><button data-filter="shadow">有独立阴影参考</button><button data-filter="frame">含帧表 / 状态图</button></nav></div></header>
-<main class="wrap"><div class="notice"><strong>审批范围</strong> 钢炉、电力机械臂、输送带、分流器、地下传送带和地下管道四类优先资产已完成材质精修，分流器和地下传送带沿用原生角度锁定方案。所有新图仍标注为“原生角度锁定 · 静态待验收”，不等同于游戏内通过。</div><section class="stats"><div class="stat"><strong id="count">6</strong><span>本轮资产</span></div><div class="stat"><strong>V4</strong><span>材质精修</span></div><div class="stat"><strong id="shadowCount">5</strong><span>有独立阴影或占地基准</span></div><div class="stat"><strong>0</strong><span>未获许可原始素材</span></div></section><section class="grid" id="grid"></section><div class="foot">版本 2027.01.01-reference-redraw-v4 · 生成内容为本项目原创参考重绘与原生资产对照 · 运行时验收状态 pending · 公开发布不包含凭据、临时文件或未获再分发许可的战锤原始素材。</div></main>
+<main class="wrap"><div class="notice"><strong>审批范围</strong> 本轮六类资产中，钢炉、电力机械臂、输送带和地下管道四类优先资产完成材质精修，分流器和地下传送带沿用原生角度锁定方案并保持同一色阶规则。所有新图仍标注为“原生角度锁定 · 静态待验收”，不等同于游戏内通过。</div><section class="stats"><div class="stat"><strong id="count">6</strong><span>本轮资产</span></div><div class="stat"><strong>V4</strong><span>材质精修</span></div><div class="stat"><strong id="shadowCount">5</strong><span>有独立阴影或占地基准</span></div><div class="stat"><strong>0</strong><span>未获许可原始素材</span></div></section><section class="grid" id="grid"></section><div class="foot">版本 2027.01.01-reference-redraw-v4 · 生成内容为本项目原创参考重绘与原生资产对照 · 运行时验收状态 pending · 公开发布不包含凭据、临时文件或未获再分发许可的战锤原始素材。</div></main>
 <div class="modal" id="modal"><div class="close" id="close">×</div><img id="zoom" alt="放大预览"></div>
 <script>
 const DATA={
   "title": "第一轮批准资产 · 原生角度与风格重置 v4",
   "version": "2027.01.01-reference-redraw-v4",
-  "generated_utc": "2027-01-01T21:09:30Z",
+  "generated_utc": "2027-01-01T21:15:17Z",
   "status": "原生角度锁定 · 静态待验收",
   "assets": [
     {
@@ -64,7 +64,8 @@ const DATA={
       "alpha_iou": 1.0,
       "bbox_iou": 1.0,
       "note": "原生钢炉主图 171×174 与三分之四视角完全保留，机械教红黑铜只替换表面材质。",
-      "rule": "原生钢炉主图 171×174 与三分之四视角完全保留，机械教红黑铜只替换表面材质。"
+      "rule": "原生钢炉主图 171×174 与三分之四视角完全保留，机械教红黑铜只替换表面材质。",
+      "priority_pass": true
     },
     {
       "id": "electric-inserter",
@@ -108,7 +109,8 @@ const DATA={
       "alpha_iou": 1.0,
       "bbox_iou": 1.0,
       "note": "原生平台四状态 4×105×79 保留，手臂图层沿用原生几何，不再拉伸改变机械臂角度。",
-      "rule": "原生平台四状态 4×105×79 保留，手臂图层沿用原生几何，不再拉伸改变机械臂角度。"
+      "rule": "原生平台四状态 4×105×79 保留，手臂图层沿用原生几何，不再拉伸改变机械臂角度。",
+      "priority_pass": true
     },
     {
       "id": "transport-belt",
@@ -152,7 +154,8 @@ const DATA={
       "alpha_iou": 1.0,
       "bbox_iou": 1.0,
       "note": "原生 20×16 帧表、箭头方向、链条和转角全部保留，只做深红黑铁与黄铜识别重绘。",
-      "rule": "原生 20×16 帧表、箭头方向、链条和转角全部保留，只做深红黑铁与黄铜识别重绘。"
+      "rule": "原生 20×16 帧表、箭头方向、链条和转角全部保留，只做深红黑铁与黄铜识别重绘。",
+      "priority_pass": true
     },
     {
       "id": "splitter",
@@ -199,7 +202,8 @@ const DATA={
       "alpha_iou": 1.0,
       "bbox_iou": 1.0,
       "note": "原生四向分流器帧表保留，入口、出口和顶面角度不变，机械教材质只覆盖颜色层。",
-      "rule": "原生四向分流器帧表保留，入口、出口和顶面角度不变，机械教材质只覆盖颜色层。"
+      "rule": "原生四向分流器帧表保留，入口、出口和顶面角度不变，机械教材质只覆盖颜色层。",
+      "priority_pass": false
     },
     {
       "id": "underground-belt",
@@ -246,7 +250,8 @@ const DATA={
       "alpha_iou": 1.0,
       "bbox_iou": 1.0,
       "note": "原生埋地结构、前后端点和箭头方向保留，地下落点不再用候选角度替换。",
-      "rule": "原生埋地结构、前后端点和箭头方向保留，地下落点不再用候选角度替换。"
+      "rule": "原生埋地结构、前后端点和箭头方向保留，地下落点不再用候选角度替换。",
+      "priority_pass": false
     },
     {
       "id": "pipe-to-ground",
@@ -293,7 +298,8 @@ const DATA={
       "alpha_iou": 1.0,
       "bbox_iou": 1.0,
       "note": "原生四方向管口与流体接口保留，压力法兰和暗红管体只在原生轮廓内重绘。",
-      "rule": "原生四方向管口与流体接口保留，压力法兰和暗红管体只在原生轮廓内重绘。"
+      "rule": "原生四方向管口与流体接口保留，压力法兰和暗红管体只在原生轮廓内重绘。",
+      "priority_pass": true
     }
   ]
 }
@@ -309,7 +315,7 @@ function card(a){
   return `<article class="card" data-has-shadow="${a.shadow_reference?'1':'0'}" data-has-frame="${hasFrame?'1':'0'}">
     <div class="card-head"><div><h2>${a.name_zh}</h2><div class="sub">${a.name_en} · ${a.batch}</div></div><span class="state">原生角度锁定 · 静态待验收</span></div>
     <img class="board" src="${assetPath(a.shadow_guided_board)}" data-zoom="${assetPath(a.shadow_guided_board)}" alt="${a.name_zh} 原生角度重置展板">
-    <div class="body"><div class="tags"><span class="tag">原生角度材质精修 v4</span><span class="tag">${a.runtime_acceptance}</span>${a.shadow_reference?'<span class="tag">独立阴影参考</span>':'<span class="tag">原生图层阴影</span>'}</div>
+    <div class="body"><div class="tags"><span class="tag">${a.priority_pass ? "材质精修 v4" : "原生角度锁定 v4"}</span><span class="tag">${a.runtime_acceptance}</span>${a.shadow_reference?'<span class="tag">独立阴影参考</span>':'<span class="tag">原生图层阴影</span>'}</div>
       <p class="desc">${a.note}</p><div class="details"><div><b>原生尺寸</b>${dim(a.dimensions.native)}</div><div><b>重绘尺寸</b>${dim(reskin)}</div><div><b>阴影基准</b>${dim(a.dimensions.shadow)}</div><div><b>透明像素框</b>${box(bbox)}</div></div>
       <div class="links"><a href="${assetPath(a.reference_redraw)}" target="_blank">打开原生角度重绘</a><a href="${assetPath(a.keyframe)}" target="_blank">打开原生帧表</a>${a.shadow_reference?`<a href="${assetPath(a.shadow_reference)}" target="_blank">打开阴影基准</a>`:''}<button data-copy="${assetPath(a.reference_redraw)}">复制对象路径</button></div>
     </div></article>`;
@@ -322,5 +328,6 @@ document.querySelectorAll('[data-copy]').forEach(b=>b.onclick=async()=>{await na
 document.querySelectorAll('[data-filter]').forEach(b=>b.onclick=()=>{document.querySelectorAll('[data-filter]').forEach(x=>x.classList.remove('active'));b.classList.add('active');const f=b.dataset.filter;document.querySelectorAll('.card').forEach(c=>c.classList.toggle('hidden',f==='shadow'?c.dataset.hasShadow!=='1':f==='frame'?c.dataset.hasFrame!=='1':false));count.textContent=[...document.querySelectorAll('.card:not(.hidden)')].length});
 </script>
 </body></html>
+
 
 
