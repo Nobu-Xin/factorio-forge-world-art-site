@@ -1,0 +1,142 @@
+{
+  "title": "第一轮批准资产 · 原创造型重绘 v7 技术精修",
+  "version": "2027.01.02-native-redesign-v7",
+  "generated_utc": "2027-01-02T12:05:00Z",
+  "status": "结构重绘精修 · 原生角度/占地锁定 · 阴影/接口/帧契约已标注 · 待 Factorio 实机验收",
+  "design_decision": "v7 保持 v6 的原创结构，不回退为材质换色。每张技术板把结构重绘放回原生角度和占地参考，并标注阴影、接口、帧尺寸、方向、补丁和动画契约。",
+  "source_commit": "8917f0e74eba7c9465192417be66e56d7d6f7764",
+  "assets": [
+    {
+      "id": "steel-furnace",
+      "zh": "钢炉",
+      "en": "Steel furnace",
+      "batch": "native-batch-49",
+      "native": "images/native-base/steel-furnace.png",
+      "redesign_v6": "reference-redraw-20270101-v6/steel-furnace-ai-redesign-v6.png",
+      "sheet_v7": "reference-redraw-20270101-v7/steel-furnace-v7-technical.png",
+      "footprint": "2×2 格",
+      "angle_contract": "原生等距俯视角，炉门朝南",
+      "frame_contract": "主图 171×174，scale 0.5，单帧",
+      "animation_contract": "working_visualisations 保留 48 帧",
+      "shadow_contract": "steel-furnace-shadow.png，277×85，draw_as_shadow 原样保留",
+      "interfaces": [
+        "燃料槽 · 南侧底部",
+        "矿石输入 · 西侧",
+        "锭材输出 · 东侧",
+        "炉门工作层 · 南侧"
+      ],
+      "structure": "新炉体、分段排烟筒、压力歧管、机械教护龛、前置炉口",
+      "status": "结构重绘精修 · 阴影/接口/帧契约已标注 · Factorio 实机验收 pending"
+    },
+    {
+      "id": "electric-inserter",
+      "zh": "电力机械臂",
+      "en": "Electric inserter",
+      "batch": "native-batch-01",
+      "native": "images/native-base/inserter-platform.png",
+      "redesign_v6": "reference-redraw-20270101-v6/electric-inserter-ai-redesign-v6.png",
+      "sheet_v7": "reference-redraw-20270101-v7/electric-inserter-v7-technical.png",
+      "footprint": "1×1 格",
+      "angle_contract": "原生平台透视，夹爪轨迹沿南北轴",
+      "frame_contract": "平台 420×79，拆为 4×105×79 状态帧",
+      "animation_contract": "hand base 32×136，open/closed 72×164",
+      "shadow_contract": "原生平台与手臂阴影字段保留，禁止自由投影",
+      "interfaces": [
+        "pickup · 西北端",
+        "drop · 东南端",
+        "电力连接 · 底座",
+        "状态灯 · 顶部"
+      ],
+      "structure": "新底座、齿轮回转台、分段伺服臂、电弧能量筒、独立夹爪",
+      "status": "结构重绘精修 · 阴影/接口/帧契约已标注 · Factorio 实机验收 pending"
+    },
+    {
+      "id": "transport-belt",
+      "zh": "输送带",
+      "en": "Transport belt",
+      "batch": "native-batch-05",
+      "native": "images/native-base/transport-belt.png",
+      "redesign_v6": "reference-redraw-20270101-v6/transport-belt-ai-redesign-v6.png",
+      "sheet_v7": "reference-redraw-20270101-v7/transport-belt-v7-technical.png",
+      "footprint": "1×1 格",
+      "angle_contract": "原生 20 方向，直线与转角不重排",
+      "frame_contract": "2048×2560 图集，16×20，单帧 128×128",
+      "animation_contract": "frame_count 16，direction_count 20",
+      "shadow_contract": "alpha bbox (27,37)-(2023,2541)，阴影与连接器字段保留",
+      "interfaces": [
+        "输入端 · 当前帧左端",
+        "输出端 · 当前帧右端",
+        "物品中心线 · 128×128 帧中线",
+        "相邻连接 · 端点"
+      ],
+      "structure": "新链节、双层护板、黄铜导轨、机械教徽记、独立检修模块",
+      "status": "结构重绘精修 · 阴影/接口/帧契约已标注 · Factorio 实机验收 pending"
+    },
+    {
+      "id": "splitter",
+      "zh": "分流器",
+      "en": "Splitter",
+      "batch": "native-batch-06",
+      "native": "images/native-base/splitter-north.png",
+      "redesign_v6": "reference-redraw-20270101-v6/splitter-ai-redesign-v6.png",
+      "sheet_v7": "reference-redraw-20270101-v7/splitter-v7-technical.png",
+      "footprint": "2×1 格",
+      "angle_contract": "四向原生透视，入口/双出口位置固定",
+      "frame_contract": "N 1280×280，E 720×336，S 1312×256，W 720×344",
+      "animation_contract": "每方向 32 帧，line_length 8，top patch 独立",
+      "shadow_contract": "原生四向阴影与 east/west top patch 保留",
+      "interfaces": [
+        "输入端 · 中轴",
+        "输出 A · 东北侧",
+        "输出 B · 东南侧",
+        "电路接口 · 侧板"
+      ],
+      "structure": "新 Y 型通道、中央分流鼓、双侧装甲、顶部维修舱、黄铜法兰",
+      "status": "结构重绘精修 · 阴影/接口/帧契约已标注 · Factorio 实机验收 pending"
+    },
+    {
+      "id": "underground-belt",
+      "zh": "地下传送带",
+      "en": "Underground belt",
+      "batch": "native-batch-07",
+      "native": "images/native-base/underground-belt-structure.png",
+      "redesign_v6": "reference-redraw-20270101-v6/underground-belt-ai-redesign-v6.png",
+      "sheet_v7": "reference-redraw-20270101-v7/underground-belt-v7-technical.png",
+      "footprint": "1×1 格端点",
+      "angle_contract": "原生四行结构图，前后端方向不翻转",
+      "frame_contract": "structure 768×768，4×4 个 192×192 单元",
+      "animation_contract": "back/front patch 各 768×192，y offset 保持",
+      "shadow_contract": "原生阴影、地下箭头和前后补丁不改",
+      "interfaces": [
+        "地面输入 · 端点",
+        "地下输出 · 连接方向",
+        "侧装载 · 原生字段",
+        "最大距离 · 原生字段"
+      ],
+      "structure": "新拱门壳体、链轨隧道、压力夹具、侧向伺服舱、可见检修门",
+      "status": "结构重绘精修 · 阴影/接口/帧契约已标注 · Factorio 实机验收 pending"
+    },
+    {
+      "id": "pipe-to-ground",
+      "zh": "地下管道",
+      "en": "Pipe to ground",
+      "batch": "native-batch-13",
+      "native": "images/native-base/pipe-to-ground-up.png",
+      "redesign_v6": "reference-redraw-20270101-v6/pipe-to-ground-ai-redesign-v6.png",
+      "sheet_v7": "reference-redraw-20270101-v7/pipe-to-ground-v7-technical.png",
+      "footprint": "1×1 格端点",
+      "angle_contract": "north/south/east/west 四方向原生端点",
+      "frame_contract": "四方向各 128×128，图标 120×64",
+      "animation_contract": "fluid_box 100，两端 pipe connection，max distance 10",
+      "shadow_contract": "四方向原生地面阴影和电路连接器保持",
+      "interfaces": [
+        "地面管口 · 上端",
+        "地下管口 · 下端",
+        "流体连接 · pipe connection",
+        "电路连接 · 原生 connector"
+      ],
+      "structure": "新压力歧管、锁紧法兰、铜色分段管、压力表、下沉连接口",
+      "status": "结构重绘精修 · 阴影/接口/帧契约已标注 · Factorio 实机验收 pending"
+    }
+  ]
+}
