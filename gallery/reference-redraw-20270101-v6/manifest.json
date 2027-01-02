@@ -1,0 +1,153 @@
+{
+  "title": "第一轮批准资产 · 原创造型重绘 v6",
+  "version": "2027.01.02-native-redesign-v6",
+  "generated_utc": "2027-01-02T11:10:00Z",
+  "status": "原创造型重绘 · 待拆帧 · 待 Factorio 实机验收",
+  "design_decision": "v4/v5 的材质换色方案不作为本轮设计依据。v6 重新设计结构、外壳和机械构件，原生资产只提供角度、占地、功能和帧表约束。",
+  "assets": [
+    {
+      "id": "steel-furnace",
+      "zh": "钢炉",
+      "en": "Steel furnace",
+      "batch": "native-batch-01",
+      "native": "images/native-base/steel-furnace.png",
+      "redesign": "reference-redraw-20270101-v6/steel-furnace-ai-redesign-v6.png",
+      "structure": "新炉体 + 分段排烟筒 + 压力管路 + 机械教护龛 + 前置炉口",
+      "note": "完全重新设计炉体分件。排烟筒、压力表、侧向管路和前置炉口都采用新的构造关系，原图只提供观察角度和占地参考。",
+      "generated_dimensions": [
+        1243,
+        1265
+      ],
+      "alpha_bbox": [
+        0,
+        0,
+        1227,
+        1265
+      ],
+      "status": "原创造型重绘 · 待拆帧",
+      "runtime_acceptance": "pending",
+      "angle_constraint": "Factorio 原生角度参考",
+      "footprint_constraint": "Factorio 原生占地参考"
+    },
+    {
+      "id": "electric-inserter",
+      "zh": "电力机械臂",
+      "en": "Electric inserter",
+      "batch": "native-batch-01",
+      "native": "images/native-base/inserter-platform.png",
+      "redesign": "reference-redraw-20270101-v6/electric-inserter-ai-redesign-v6.png",
+      "structure": "新底座 + 齿轮回转台 + 分段伺服臂 + 电弧能量筒 + 夹爪",
+      "note": "不再把原机械臂染成红色。底座、转台、能源筒、线束和夹爪全部重新设计，后续再拆成四状态帧。",
+      "generated_dimensions": [
+        2172,
+        724
+      ],
+      "alpha_bbox": [
+        97,
+        15,
+        2104,
+        724
+      ],
+      "status": "原创造型重绘 · 待拆帧",
+      "runtime_acceptance": "pending",
+      "angle_constraint": "Factorio 原生角度参考",
+      "footprint_constraint": "Factorio 原生占地参考"
+    },
+    {
+      "id": "transport-belt",
+      "zh": "输送带",
+      "en": "Transport belt",
+      "batch": "native-batch-05",
+      "native": "images/native-base/transport-belt.png",
+      "redesign": "reference-redraw-20270101-v6/transport-belt-ai-redesign-v6.png",
+      "structure": "新链节 + 双层护板 + 黄铜导轨 + 机械教徽记 + 独立检修模块",
+      "note": "重做传送带的结构层次。链条、护板、导轨和检修模块都有独立造型，后续会按 Factorio 帧表拆分。",
+      "generated_dimensions": [
+        1285,
+        1224
+      ],
+      "alpha_bbox": [
+        0,
+        0,
+        1285,
+        1224
+      ],
+      "status": "原创造型重绘 · 待拆帧",
+      "runtime_acceptance": "pending",
+      "angle_constraint": "Factorio 原生角度参考",
+      "footprint_constraint": "Factorio 原生占地参考"
+    },
+    {
+      "id": "splitter",
+      "zh": "分流器",
+      "en": "Splitter",
+      "batch": "native-batch-06",
+      "native": "images/native-base/splitter-north.png",
+      "redesign": "reference-redraw-20270101-v6/splitter-ai-redesign-v6.png",
+      "structure": "新 Y 型通道 + 中央分流鼓 + 双侧装甲 + 顶部维修舱 + 黄铜法兰",
+      "note": "重新规划入口、中央分流鼓和两个出口的结构关系。四向版本会从这套母体重新建模，保持原生功能布局。",
+      "generated_dimensions": [
+        2172,
+        724
+      ],
+      "alpha_bbox": [
+        0,
+        0,
+        2136,
+        724
+      ],
+      "status": "原创造型重绘 · 待拆帧",
+      "runtime_acceptance": "pending",
+      "angle_constraint": "Factorio 原生角度参考",
+      "footprint_constraint": "Factorio 原生占地参考"
+    },
+    {
+      "id": "underground-belt",
+      "zh": "地下传送带",
+      "en": "Underground belt",
+      "batch": "native-batch-07",
+      "native": "images/native-base/underground-belt-structure.png",
+      "redesign": "reference-redraw-20270101-v6/underground-belt-ai-redesign-v6.png",
+      "structure": "新拱门壳体 + 链轨隧道 + 压力夹具 + 侧向伺服舱 + 可见检修门",
+      "note": "重做入口拱门与内部链轨，不再复制原候选的红色外观。前端、后端和连接方向会按原生占地重新拆层。",
+      "generated_dimensions": [
+        1254,
+        1254
+      ],
+      "alpha_bbox": [
+        0,
+        9,
+        1240,
+        1254
+      ],
+      "status": "原创造型重绘 · 待拆帧",
+      "runtime_acceptance": "pending",
+      "angle_constraint": "Factorio 原生角度参考",
+      "footprint_constraint": "Factorio 原生占地参考"
+    },
+    {
+      "id": "pipe-to-ground",
+      "zh": "地下管道",
+      "en": "Pipe to ground",
+      "batch": "native-batch-13",
+      "native": "images/native-base/pipe-to-ground-up.png",
+      "redesign": "reference-redraw-20270101-v6/pipe-to-ground-ai-redesign-v6.png",
+      "structure": "新压力歧管 + 锁紧法兰 + 铜色分段管 + 压力表 + 下沉连接口",
+      "note": "管口、法兰、压力表和下沉连接重新设计，四方向将以同一母体旋转重建，不继续沿用旧版换色图。",
+      "generated_dimensions": [
+        1254,
+        1254
+      ],
+      "alpha_bbox": [
+        0,
+        25,
+        1224,
+        1254
+      ],
+      "status": "原创造型重绘 · 待拆帧",
+      "runtime_acceptance": "pending",
+      "angle_constraint": "Factorio 原生角度参考",
+      "footprint_constraint": "Factorio 原生占地参考"
+    }
+  ]
+}
