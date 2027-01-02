@@ -1,0 +1,257 @@
+{
+  "mod": "fw-native-redesign-v7_0.1.0",
+  "version": "0.1.0",
+  "status": "pixelized integration candidate · runtime pending",
+  "files": [
+    {
+      "path": "graphics/entity/steel-furnace.png",
+      "size": [
+        171,
+        174
+      ],
+      "mode": "RGBA",
+      "bytes": 34850,
+      "sha256": "e9a0c2f10d6f6e739d5ba8360bc34a1df6cededb54bd58d95df5534054ce7f9c"
+    },
+    {
+      "path": "graphics/entity/inserter-hand-base.png",
+      "size": [
+        32,
+        136
+      ],
+      "mode": "RGBA",
+      "bytes": 7306,
+      "sha256": "f7cc7d29c07a78a76fae164325d525d6872ff65f7237a9f1bc0aa7c26dcafd8e"
+    },
+    {
+      "path": "graphics/entity/inserter-hand-open.png",
+      "size": [
+        72,
+        164
+      ],
+      "mode": "RGBA",
+      "bytes": 11962,
+      "sha256": "953f33b1d27a3a5e5ac333744562c894237cfa093da0913f12d8afe8e6ffb03e"
+    },
+    {
+      "path": "graphics/entity/inserter-hand-closed.png",
+      "size": [
+        72,
+        164
+      ],
+      "mode": "RGBA",
+      "bytes": 11884,
+      "sha256": "8f3faf7de07f44a3468dab98551c11898a4de6f6b58de4a906de9d916985d4eb"
+    },
+    {
+      "path": "graphics/entity/inserter-platform.png",
+      "size": [
+        420,
+        79
+      ],
+      "mode": "RGBA",
+      "bytes": 38918,
+      "sha256": "b7e7c7947915672e29352ef50d86404f4d50a7f092ad32d55600a5cacb60bfbd"
+    },
+    {
+      "path": "graphics/entity/transport-belt.png",
+      "size": [
+        2048,
+        2560
+      ],
+      "mode": "RGBA",
+      "bytes": 759586,
+      "sha256": "3f7bb35b7343b302fdcd89673ab268f736d9bccbc82669084f83c4bb1e1144ed"
+    },
+    {
+      "path": "graphics/entity/splitter-north.png",
+      "size": [
+        1280,
+        280
+      ],
+      "mode": "RGBA",
+      "bytes": 515840,
+      "sha256": "1a0d972286ef377a6500352a13548071839b85df6061e6e1a9bdcb132c910691"
+    },
+    {
+      "path": "graphics/entity/splitter-east.png",
+      "size": [
+        720,
+        336
+      ],
+      "mode": "RGBA",
+      "bytes": 393444,
+      "sha256": "95cd079281b10b0b9c0117a4c33244baaa777c428c9712be14df326f1e046ee4"
+    },
+    {
+      "path": "graphics/entity/splitter-south.png",
+      "size": [
+        1312,
+        256
+      ],
+      "mode": "RGBA",
+      "bytes": 426586,
+      "sha256": "e567cfd0f551a796f5f6c62f3b904ca779b6db4b8b8e73d106221962e4ab67f2"
+    },
+    {
+      "path": "graphics/entity/splitter-west.png",
+      "size": [
+        720,
+        344
+      ],
+      "mode": "RGBA",
+      "bytes": 440346,
+      "sha256": "164de5af0200e04e4177d2c2a622fef8d98a74a50f4d61ecacc25b0aad697959"
+    },
+    {
+      "path": "graphics/entity/splitter-east-top_patch.png",
+      "size": [
+        720,
+        416
+      ],
+      "mode": "RGBA",
+      "bytes": 387515,
+      "sha256": "0769fac266d33153d073153c422a53093e0277a33f18b3be112ecc527f861e0b"
+    },
+    {
+      "path": "graphics/entity/splitter-west-top_patch.png",
+      "size": [
+        720,
+        384
+      ],
+      "mode": "RGBA",
+      "bytes": 379375,
+      "sha256": "313fa069422754b39792455fb31915f676b775d3de1e8bbe7abe3056ca59c7ab"
+    },
+    {
+      "path": "graphics/entity/underground-belt-structure.png",
+      "size": [
+        768,
+        768
+      ],
+      "mode": "RGBA",
+      "bytes": 116138,
+      "sha256": "18698f0892703434b98effb12136f7d439b1c333db96aa030c15613c86061a06"
+    },
+    {
+      "path": "graphics/entity/underground-belt-structure-back-patch.png",
+      "size": [
+        768,
+        192
+      ],
+      "mode": "RGBA",
+      "bytes": 1989,
+      "sha256": "90274aa8136549c47b6b1254928bbe92ff978188e9f7f97f4554a59b8a578cd8"
+    },
+    {
+      "path": "graphics/entity/underground-belt-structure-front-patch.png",
+      "size": [
+        768,
+        192
+      ],
+      "mode": "RGBA",
+      "bytes": 6941,
+      "sha256": "94494cf1e4bd795bdc45de8e238d283fe35070b28b34ba7f9a4c3a7a7789aac9"
+    },
+    {
+      "path": "graphics/entity/pipe-to-ground-up.png",
+      "size": [
+        128,
+        128
+      ],
+      "mode": "RGBA",
+      "bytes": 8232,
+      "sha256": "05ccd276247108f8e58d5f4b77db95ed41270f23f5c7c5c306a0cab116df717c"
+    },
+    {
+      "path": "graphics/entity/pipe-to-ground-down.png",
+      "size": [
+        128,
+        128
+      ],
+      "mode": "RGBA",
+      "bytes": 3912,
+      "sha256": "1d21b5a85d5f5199100f62f8bf2505c5de8f5f369d9b05b808ae888320d6ce13"
+    },
+    {
+      "path": "graphics/entity/pipe-to-ground-left.png",
+      "size": [
+        128,
+        128
+      ],
+      "mode": "RGBA",
+      "bytes": 6084,
+      "sha256": "7379f06177a734569daee5b0a652d25bf1516701553672210572583db8d9c9de"
+    },
+    {
+      "path": "graphics/entity/pipe-to-ground-right.png",
+      "size": [
+        128,
+        128
+      ],
+      "mode": "RGBA",
+      "bytes": 7747,
+      "sha256": "7883df4d30a1d783cb816626416f4764b6c9b51f2301cad8ded9661af92acea6"
+    },
+    {
+      "path": "graphics/icons/steel-furnace.png",
+      "size": [
+        120,
+        64
+      ],
+      "mode": "RGBA",
+      "bytes": 13202,
+      "sha256": "801e7da6875561b7cef0e9a0dd7c92903b128e4e8101a702d3fcd2919746643e"
+    },
+    {
+      "path": "graphics/icons/inserter.png",
+      "size": [
+        120,
+        64
+      ],
+      "mode": "RGBA",
+      "bytes": 8921,
+      "sha256": "4a6265b1a27c9c8b3d1cf8c1c9f0003493611084e8e63d48a0fdd1f1c6b08c29"
+    },
+    {
+      "path": "graphics/icons/transport-belt.png",
+      "size": [
+        120,
+        64
+      ],
+      "mode": "RGBA",
+      "bytes": 15676,
+      "sha256": "43301a1cdb26e4bacc3500082d8d2356c2c50098a132472921df5fd2b27f6a94"
+    },
+    {
+      "path": "graphics/icons/splitter.png",
+      "size": [
+        120,
+        64
+      ],
+      "mode": "RGBA",
+      "bytes": 12458,
+      "sha256": "2daa9431332463088ad30299875cbcb757b6cbd7f8d892b0073af5c5feb5bbb8"
+    },
+    {
+      "path": "graphics/icons/underground-belt.png",
+      "size": [
+        120,
+        64
+      ],
+      "mode": "RGBA",
+      "bytes": 11985,
+      "sha256": "ad44a904a4bb1cc03f7387514c55778d69b1b4be1f7c875a52089ba4037f6df5"
+    },
+    {
+      "path": "graphics/icons/pipe-to-ground.png",
+      "size": [
+        120,
+        64
+      ],
+      "mode": "RGBA",
+      "bytes": 10818,
+      "sha256": "a705f25af5f244891c7ef373bf6b064b280cd67acb543619435212f0e06fc47b"
+    }
+  ]
+}
