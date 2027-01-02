@@ -1,0 +1,11 @@
+{
+  "name": "fw-native-redesign-v7_0.1.0",
+  "version": "0.1.0",
+  "title": "Forge World Native Redesign v7",
+  "author": "Forge World team",
+  "factorio_version": "2.1",
+  "dependencies": [
+    "base >= 2.1.0"
+  ],
+  "description": "Pixelized v7 structural redraw frame preview for six native assets. Visual layers only, runtime acceptance pending."
+}

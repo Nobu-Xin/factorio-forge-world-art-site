@@ -79,3 +79,5 @@
 - 交付状态：静态技术精修完成，进入像素化和 Mod 接入前检查，Factorio 实机验收仍待执行。
 - Mod 包：[fw-native-redesign-v7_0.1.0.zip](mods/fw-native-redesign-v7_0.1.0.zip)
 - Mod 状态：六类资产已生成像素化帧 PNG，并写入隔离 `data-final-fixes.lua`。阴影、接口、碰撞、方向和行为字段沿用原生原型，运行时验收 pending。
+
+- v7 Mod 帧浏览页：mods/fw-native-redesign-v7_0.1.0/index.html，可直接检查 25 张展开的 RGBA PNG。
